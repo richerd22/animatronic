@@ -38,7 +38,7 @@ The wait has a paper trail. In June 2020 Rohde said there was no easy or timely 
 
 ### Why did the Disneyland dragon catch fire?
 
-The likely reason is leaking fuel. On April 22, 2023, the 45-foot dragon in the show *Fantasmic!* was breathing fire as usual near the end of the night's last performance in California when the fire spread to the dragon.[^now-yahoo-dragon][^now-people-dragon] Videos seemed to show liquid dripping from its mouth beforehand, and an early release pointed to a leak of flammable fluid.[^now-gizdragon][^now-people-dragon] The official word at the time was that the cause was under investigation.[^now-wdwnt-dragon]
+No official cause turned up in the coverage. On April 22, 2023, the 45-foot dragon in the show *Fantasmic!* was breathing fire as usual near the end of the night's last performance in California when the fire spread to the dragon.[^now-yahoo-dragon][^now-people-dragon] Videos seemed to show liquid dripping from its mouth beforehand, and an early release pointed to a leak of flammable fluid.[^now-gizdragon][^now-people-dragon] The official word was that investigators had not determined the cause.[^now-nbcdragon]
 
 The island stage and the attractions nearby were cleared.[^now-yahoo-dragon] First reports said nobody was hurt; later ones said six workers were treated for smoke inhalation.[^now-gizdragon][^now-yahoo-dragon] Disney suspended similar fire effects at its other parks.[^now-yahoo-dragon][^now-global]
 

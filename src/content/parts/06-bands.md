@@ -35,13 +35,13 @@ Phonographs and radio finished the business in the 1920s.[^bnd-atlashup] Hupfeld
 
 ### Who are the robots in Compressorhead?
 
-Stickboy, Fingers and Bones, on drums, guitar and bass. They are the work of the Berlin artist Frank Barnes and several collaborators, and they are built from recycled parts.[^bnd-wikicomp] Stickboy came first, in 2007. He has four arms, two feet for the double kick drum, and a small assistant called Stickboy Junior who looks after the hi-hat.[^bnd-stuff] His kit has 14 pieces.[^bnd-hack]
+Stickboy, Fingers and Bones, on drums, guitar and bass. They are the work of the Berlin artists Frank Barnes and Markus Kolb and the engineer Stock Plum,[^bnd-raw] and they are built from scrap metal.[^bnd-rr] Stickboy came first, in 2007. He has four arms, two feet for the double kick drum, and a small assistant called Stickboy Junior who looks after the hi-hat.[^bnd-stuff] His kit has 14 pieces.[^bnd-hack]
 
 Fingers followed in 2009 and plays a Gibson Flying V.[^bnd-rijeka] He is usually credited with 78 fingers.[^bnd-npr13] The program for Rijeka's year as European Capital of Culture gave him 76.[^bnd-rijeka] He doesn't have hands in the usual sense. The fingers are pneumatic tubes fixed permanently along the guitar.[^bnd-eng] Bones, finished in 2012, rides on tank-style treads and plays an unmodified bass.[^bnd-hack]
 
 They stand about five feet tall.[^bnd-rr] By January 2013 they were booked for Australia's Big Day Out alongside Red Hot Chili Peppers and The Killers.[^bnd-nme]
 
-What they lacked was a singer. In November 2015 their makers opened a Kickstarter campaign for $318,445 to build one and record an album of 14 songs written for the band.[^bnd-rr] The vocalist, Mega-Wattson, was built in 2017, and its voice belongs to John Wright of the Canadian punk band NoMeansNo.[^bnd-wikiwand][^bnd-vicejw] The album, *Party Machine*, came out the same year.[^bnd-wikiwand] So the drumming is a robot's and the singing is a man's, which reverses the usual order of what machines are said to replace.
+What they lacked was a singer. In November 2015 their makers opened a Kickstarter campaign for $318,445 to build one and record an album of 14 songs written for the band.[^bnd-rr] The vocalist, Mega-Wattson, was on stage with them by 2017.[^bnd-raw] Its voice belongs to John Wright of the Canadian punk band NoMeansNo, who also wrote the songs.[^bnd-rr] The album, *Party Machine*, came out the same year.[^bnd-wikiwand] So the drumming is a robot's and the singing is a man's, which reverses the usual order of what machines are said to replace.
 
 ### What was the Z-Machines robot band?
 

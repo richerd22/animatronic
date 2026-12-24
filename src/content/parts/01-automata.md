@@ -43,7 +43,7 @@ In 1796 Hosokawa Hanzo published *Karakuri zui*, an illustrated manual that show
 
 The duck was real and the digestion was fake. Jacques de Vaucanson built it in Paris, and one history dates it to 1738.[^aut-hoi-vau] It was the size of a living duck, cased in gold-plated copper.[^aut-duck] It could quack, rise on its legs and appear to eat, digest and excrete.[^aut-aps]
 
-What went in never came out. The grain collected in one container, and the droppings had been loaded beforehand into another.[^aut-duck] The magician and automaton builder Jean-Eugene Robert-Houdin examined the duck in 1844 and found the trick.[^aut-duck] By then it had spent years forgotten, and had been found again in a pawnshop attic.[^aut-smith] It is thought to have burned in a museum fire in 1879.[^aut-duck2]
+What went in never came out. The droppings were breadcrumbs, dyed green and loaded beforehand.[^aut-aps] The magician and automaton builder Jean-Eugene Robert-Houdin examined the duck in 1844 and found the trick.[^aut-aps][^aut-duck] By then it had spent years forgotten, and had been found again in a pawnshop attic.[^aut-smith] It is thought to have burned in a museum fire in 1879.[^aut-duck2]
 
 His earlier flute player was the more honest machine. Shown to the public on February 11, 1738, it drew regular crowds for over a year.[^aut-aps2] Bellows and pipes supplied the breath, and a movable tongue controlled the air.[^aut-aps] It really played the flute it was holding, with leather over its wooden fingers.[^aut-linda] The bare fingers had not been pliable enough to play properly, so Vaucanson gloved them in skin.[^aut-vauwiki] Covering a hard mechanism with something soft has been a problem [ever since](/skin/).
 
@@ -59,7 +59,7 @@ The Writer is a mechanical boy about 70 centimeters tall who dips a quill in ink
 
 Inside the Writer is a stack of 40 cams. Three followers read their edges and turn the shapes into movements of the arm.[^aut-zme] The message itself is set separately, with tabs on a wheel that choose the letters one at a time.[^aut-hoi-jd] Change the tabs and the boy writes something else. He also shakes his wrist so the ink doesn't drip.[^aut-hoi-jd]
 
-The three went on tour, and were lost more than once. A local history society bought them in 1906 for 75,000 gold francs and gave them to the museum in Neuchatel, Switzerland.[^aut-jdwiki2] *Atlas Obscura* lists demonstrations on the first Sunday of every month.[^aut-ao]
+The three went on tour, and were lost more than once. A local history society bought them in 1906 for 75,000 gold francs and gave them to the museum in Neuchatel, Switzerland.[^aut-hblog] *Atlas Obscura* lists demonstrations on the first Sunday of every month.[^aut-ao]
 
 ### When did department stores start using animated window displays?
 
