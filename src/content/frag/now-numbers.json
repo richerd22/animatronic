@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Custom animatronic figure",
+  "year": "2026",
+  "kind": "Price",
+  "figure": "about $10,000 to well over $1 million",
+  "detail": "Garner Holt Productions, on its own custom work. Undated page read in 2026.",
+  "source_url": "https://garnerholt.com/ghp-inc/about-us/faq.aspx"
+ },
+ {
+  "name": "Simple figure from Sally",
+  "year": "1998",
+  "kind": "Price",
+  "figure": "$20,000",
+  "detail": "The Christian Science Monitor, for three or four movements.",
+  "source_url": "https://csmonitor.com/1998/0714/071498.home.home.2.html"
+ },
+ {
+  "name": "Life-size dinosaur, factory listing",
+  "year": "2026",
+  "kind": "Price",
+  "figure": "$2,800",
+  "detail": "Alibaba asking price for one to three pieces. Undated listing read in 2026.",
+  "source_url": "https://alibaba.com/product-introduction/Factory-Price-Custom-Dinosaur-Replica-Animatronic_1600201625136.html"
+ },
+ {
+  "name": "Spider-Man stunt robot, height of flight",
+  "year": "2021",
+  "kind": "Size",
+  "figure": "65 feet",
+  "detail": "Gigazine, on test flights. The Robot Report says 85 feet.",
+  "source_url": "https://gigazine.net/gsc_news/en/20211004-disney-robotic-spider-man/"
+ },
+ {
+  "name": "Calgary Zoo dinosaurs, daily performances",
+  "year": "2015",
+  "kind": "Count",
+  "figure": "about 320 a day",
+  "detail": "Calgary Herald, for each moving dinosaur.",
+  "source_url": "https://www.pressreader.com/canada/calgary-herald/20150328/281676843410856"
+ },
+ {
+  "name": "Zigong lantern and dinosaur workers",
+  "year": "2025",
+  "kind": "Count",
+  "figure": "about 100,000",
+  "detail": "People's Daily Online, year-round. Seasonal peak 150,000.",
+  "source_url": "https://en.people.cn/n3/2025/0610/c90000-20325525.html"
+ },
+ {
+  "name": "Garner Holt figures built",
+  "year": "2012",
+  "kind": "Count",
+  "figure": "almost 3,500",
+  "detail": "Garner Holt, on the 35th anniversary of his company.",
+  "source_url": "https://www.inparkmagazine.com/garner-holt-productions-celebrates-thirty-five-years-of-themed-attraction-innovation/amp/"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Ben Franklin",
+  "year": "1982",
+  "maker": "Walt Disney's Imagineers",
+  "where": "The American Adventure, Epcot",
+  "kind": "Park",
+  "detail": "About 40 separate movements in one scene.",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "name": "Wicked Witch",
+  "year": "1989",
+  "maker": "Walt Disney's Imagineers",
+  "where": "The Great Movie Ride, Florida",
+  "kind": "Park",
+  "detail": "The first of Disney's A-100 figures, with joints that give a little.",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "name": "Einstein head",
+  "year": "2007",
+  "maker": "David Hanson",
+  "where": "Hanson Robotics",
+  "kind": "Robot",
+  "detail": "33 servo motors behind the face, powered by eight AA batteries.",
+  "source_url": "https://www.designnews.com/robotics/humanoid-robots-put-best-faces-forward"
+ },
+ {
+  "name": "Sophia",
+  "year": "2016",
+  "maker": "Hanson Robotics",
+  "where": "Touring",
+  "kind": "Robot",
+  "detail": "32 motors in the head, 11 of them for the eyes and eyelids.",
+  "source_url": "https://arxiv.org/pdf/2402.06978"
+ },
+ {
+  "name": "Osaka Expo smiling robot",
+  "year": "1970",
+  "maker": "Not named by Mori",
+  "where": "World Expo, Osaka",
+  "kind": "Robot",
+  "detail": "29 pairs of artificial muscles in the face, all to smile at the right speed.",
+  "source_url": "https://spectrum.ieee.org/the-uncanny-valley"
+ }
+]

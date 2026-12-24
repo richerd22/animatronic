@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Pizza Time Theatre portrait show",
+  "year": "1977",
+  "maker": "Cyan Engineering for Atari",
+  "where": "San Jose, California",
+  "kind": "Pizza",
+  "detail": "Robots in giant picture frames on the dining room walls, doing songs and comedy routines.",
+  "source_url": "https://www.mentalfloss.com/food/restaurants/chuck-e-cheeseshowbiz-pizza-robot-wars"
+ },
+ {
+  "name": "Dolli Dimples",
+  "year": "1977 circa",
+  "maker": "Pizza Time Theatre",
+  "where": "San Jose, California",
+  "kind": "Pizza",
+  "detail": "A singing hippo, one of the rotating special guests.",
+  "source_url": "https://spectrum.ieee.org/chuck-e-cheese-animatronics"
+ },
+ {
+  "name": "The Rock-afire Explosion",
+  "year": "1980",
+  "maker": "Creative Engineering",
+  "where": "ShowBiz Pizza Place, first in Kansas City, Missouri",
+  "kind": "Pizza",
+  "detail": "A gorilla, a mouse, bears and a dog on drums. 280 shows were built by 1983.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Munch's Make Believe Band",
+  "year": "1990",
+  "maker": "ShowBiz Pizza Time",
+  "where": "Chuck E. Cheese restaurants",
+  "kind": "Pizza",
+  "detail": "The Rock-afire machinery with new characters on the outside.",
+  "source_url": "https://www.mentalfloss.com/food/restaurants/chuck-e-cheeseshowbiz-pizza-robot-wars"
+ },
+ {
+  "name": "Northridge residency",
+  "year": "2023",
+  "maker": "Chuck E. Cheese",
+  "where": "Northridge, Los Angeles, California",
+  "kind": "Pizza",
+  "detail": "The first restaurant promised a permanent band when the rest were to go.",
+  "source_url": "https://ca.finance.yahoo.com/news/show-over-munchs-believe-band-032425731.html"
+ },
+ {
+  "name": "Willowdale stage",
+  "year": "2026",
+  "maker": "Chuck E. Cheese",
+  "where": "Toronto, Canada",
+  "kind": "Pizza",
+  "detail": "A petition calls it Canada's last Munch's Make Believe Band. The plaza is the subject of a redevelopment application.",
+  "source_url": "https://www.change.org/p/save-toronto-s-last-chuck-e-cheese-location"
+ },
+ {
+  "name": "Billy Bob's Wonderland band",
+  "year": "1986",
+  "maker": "Creative Engineering",
+  "where": "Barboursville, West Virginia",
+  "kind": "Pizza",
+  "detail": "A Rock-afire Explosion that never left the pizza business.",
+  "source_url": "https://billybobs-wonderland.com/about-us"
+ },
+ {
+  "name": "Volo Museum Rock-afire Explosion",
+  "year": "2024",
+  "maker": "Creative Engineering",
+  "where": "Volo, Illinois",
+  "kind": "Museum",
+  "detail": "An original band on an enclosed stage in an outdoor courtyard, with a new 13-minute show since June 2026.",
+  "source_url": "https://volofun.com/?p=8184"
+ }
+]

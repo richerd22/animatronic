@@ -1,0 +1,72 @@
+{
+ "title": "The Animatronic: who built the robots, how they move and where the pizza band went",
+ "description": "An independent, cited guide to animatronics: clockwork dolls, Disney's birds and Lincoln, the Chuck E. Cheese band, film creatures, robot rock groups, what breaks and what one costs.",
+ "paths": [
+  {
+   "who": "Had a birthday party there",
+   "title": "The pizza years",
+   "blurb": "Two chains, two bands, one lawsuit and the last few stages.",
+   "slugs": [
+    "pizza",
+    "curtain",
+    "fear"
+   ]
+  },
+  {
+   "who": "Takes things apart",
+   "title": "Skin off",
+   "blurb": "Air, oil, motors, tape and a lot of silicone.",
+   "slugs": [
+    "works",
+    "skin",
+    "breaks"
+   ]
+  },
+  {
+   "who": "Likes them big",
+   "title": "Heavy animals",
+   "blurb": "Sharks, dinosaurs, a gorilla and a walking elephant.",
+   "slugs": [
+    "movies",
+    "stage",
+    "now"
+   ]
+  },
+  {
+   "who": "Wants the beginning",
+   "title": "Before the parks",
+   "blurb": "A duck, a boy with a quill and a bird in a cage.",
+   "slugs": [
+    "automata",
+    "disney",
+    "bands"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is an animatronic?",
+   "a": "A mechanical figure made to look and move like a person, animal or character, usually running a recorded show. It is moved by air, oil or electric motors."
+  },
+  {
+   "q": "What was the first Audio-Animatronics show?",
+   "a": "Walt Disney's Enchanted Tiki Room, which opened at Disneyland in 1963."
+  },
+  {
+   "q": "Does Chuck E. Cheese still have an animatronic band?",
+   "a": "The company has promised to keep them in five American restaurants: Northridge, Nanuet, Hicksville, Springfield and Charlotte. Fans count a sixth, in Toronto."
+  },
+  {
+   "q": "How much does an animatronic cost?",
+   "a": "Garner Holt Productions gives about $10,000 to well over $1 million for a custom figure. Factory dinosaurs have been listed from about $2,200."
+  },
+  {
+   "q": "What is the largest animatronic made for a film?",
+   "a": "The Spinosaurus from Jurassic Park III, built in 2001. Guinness World Records gives its weight as 25,000 pounds."
+  },
+  {
+   "q": "Are the animatronics in the Five Nights at Freddy's movie real?",
+   "a": "Yes. Jim Henson's Creature Shop built them as physical puppets, with several puppeteers to each."
+  }
+ ]
+}

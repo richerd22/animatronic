@@ -1,0 +1,101 @@
+[
+ {
+  "name": "The Elephant Clock",
+  "year": "1206",
+  "maker": "Ismail al-Jazari",
+  "where": "Artuqid court, Diyarbakir",
+  "kind": "Clockwork",
+  "detail": "A water clock whose driver struck the elephant on the half hour.",
+  "source_url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics"
+ },
+ {
+  "name": "The Flute Player",
+  "year": "1738",
+  "maker": "Jacques de Vaucanson",
+  "where": "Paris",
+  "kind": "Clockwork",
+  "detail": "Really played its flute, with bellows for lungs and a movable tongue.",
+  "source_url": "https://www.aps.org/publications/apsnews/201802/history.cfm"
+ },
+ {
+  "name": "The Digesting Duck",
+  "year": "1738",
+  "maker": "Jacques de Vaucanson",
+  "where": "Paris",
+  "kind": "Clockwork",
+  "detail": "A gilded copper duck that seemed to digest grain. The droppings were loaded beforehand.",
+  "source_url": "https://en.wikipedia.org/wiki/Digesting_Duck"
+ },
+ {
+  "name": "The Writer",
+  "year": "1774",
+  "maker": "Pierre Jaquet-Droz, Henri-Louis Jaquet-Droz and Jean-Frederic Leschot",
+  "where": "Neuchatel, Switzerland",
+  "kind": "Clockwork",
+  "detail": "A boy of about 6,000 parts who writes up to 40 characters with a quill.",
+  "source_url": "https://historyofinformation.com/detail.php?entryid=4350"
+ },
+ {
+  "name": "The Musician",
+  "year": "1774",
+  "maker": "Pierre Jaquet-Droz, Henri-Louis Jaquet-Droz and Jean-Frederic Leschot",
+  "where": "Neuchatel, Switzerland",
+  "kind": "Clockwork",
+  "detail": "An organ player with a mechanism of about 2,500 parts.",
+  "source_url": "https://historyofinformation.com/detail.php?entryid=4350"
+ },
+ {
+  "name": "Tea-serving doll",
+  "year": "1796",
+  "maker": "Drawn by Hosokawa Hanzo",
+  "where": "Japan",
+  "kind": "Clockwork",
+  "detail": "Rolls forward when a cup is placed on its tray and stops when the cup is lifted. Year is that of the manual Karakuri zui.",
+  "source_url": "https://otonanokagaku.net/english/products/edo/highlight.html"
+ },
+ {
+  "name": "Elektro",
+  "year": "1939",
+  "maker": "Westinghouse",
+  "where": "Mansfield Memorial Museum, Ohio",
+  "kind": "Robot",
+  "detail": "A seven-foot man with a 700-word recorded vocabulary and a smoking habit.",
+  "source_url": "https://spectrum.ieee.org/tech-history/dawn-of-electronics/elektro-the-motoman-had-the-biggest-brain-at-the-1939-worlds-fair.amp.html"
+ },
+ {
+  "name": "Sparko",
+  "year": "1940",
+  "maker": "Westinghouse",
+  "where": "New York World's Fair",
+  "kind": "Robot",
+  "detail": "Elektro's robot dog. Could bark, sit and beg.",
+  "source_url": "https://historyofinformation.com/detail.php?id=3129"
+ },
+ {
+  "name": "Project Little Man",
+  "year": "1951",
+  "maker": "Roger Broggie and Wathel Rogers",
+  "where": "Walt Disney's studio, California",
+  "kind": "Robot",
+  "detail": "A nine-inch dancer that copied Buddy Ebsen. Put on hold for Disneyland.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "name": "Enchanted Tiki Room",
+  "year": "1963",
+  "maker": "WED Enterprises",
+  "where": "Disneyland, California",
+  "kind": "Park",
+  "detail": "More than 200 birds, flowers and tiki gods cued by sound on tape.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "name": "Great Moments with Mr. Lincoln",
+  "year": "1964",
+  "maker": "WED Enterprises",
+  "where": "New York World's Fair, then Disneyland",
+  "kind": "Park",
+  "detail": "A mechanical president with a face from an 1860 life mask. By one count 57 movements, 22 of them in the head.",
+  "source_url": "https://www.waltdisney.org/blog/look-closer-great-moments-mr-lincoln"
+ }
+]

@@ -1,0 +1,72 @@
+# The Animatronic: who built the robots, how they move and where the pizza band went
+
+> An independent, cited guide to animatronics: clockwork dolls, Disney's birds and Lincoln, the Chuck E. Cheese band, film creatures, robot rock groups, what breaks and what one costs.
+
+An independent cited guide, 17,557 words, 327 sources, updated December 2026. Not affiliated with any park, restaurant, studio or company. General information, not a safety procedure: https://animatronic.cold.fyi/about/
+
+## Sections
+- [What came before the animatronic?](https://animatronic.cold.fyi/automata/): People have been building figures that move by themselves for about two thousand years, first with water, weights and rope, then with springs and cams. A mechanical boy built in Switzerland by 1774 still writes sentences of up to 40 characters with a quill. Department stores put moving figures in their windows in the 1880s, and in 1939 a seven-foot metal man smoked cigarettes at the New York World's Fair. Not one of them needed a computer.
+- [Who invented the animatronic?](https://animatronic.cold.fyi/disney/): Walt Disney's engineers did, over roughly a decade, starting in 1951 with a nine-inch dancing man that was put on hold. The first full show was the Enchanted Tiki Room in 1963, where sounds on tape told the birds when to move. A mechanical Abraham Lincoln followed at the 1964 New York World's Fair. The word came from Disney too, and Audio-Animatronics is still a registered trademark.
+- [How does an animatronic move?](https://animatronic.cold.fyi/works/): Something pushes, something tells it when, and somebody spent a long time deciding how far. The push comes from compressed air, pressurized oil or an electric motor. The timing has come from cut metal cams, tones on magnetic tape, and computer disk. The deciding is the slow part, and one account of Disney's method puts it at about eight hours for each second of movement.
+- [Who put robots in a pizza place?](https://animatronic.cold.fyi/pizza/): Nolan Bushnell, the co-founder of Atari, opened the first Pizza Time Theatre in San Jose, California, in May 1977, with robots hung on the walls in picture frames. A hotel operator who had signed up to build hundreds more left to start a rival, ShowBiz Pizza Place, with a better band called the Rock-afire Explosion. The rival bought the original out of bankruptcy, then around 1990 began turning its own gorilla, mouse and bear into Chuck E. Cheese characters.
+- [Where did the Chuck E. Cheese band go?](https://animatronic.cold.fyi/curtain/): Chuck E. Cheese said in November 2023 that it would remove its robot bands everywhere except Northridge, California. After fans objected, the number rose to five American restaurants. Fans count a sixth, in Toronto, where there is an application to build on the plaza. The older Rock-afire Explosion survives in private collections and at two places the public can visit, one in Illinois and one in West Virginia.
+- [Can robots play real instruments?](https://animatronic.cold.fyi/bands/): Yes, and they were doing it with paper rolls and real violins before the First World War. The modern bands swap the roll for a computer file and the bellows for solenoids or compressed air. Compressorhead has a guitarist with 78 fingers, or 76, depending on who counted, and Kraftwerk's robots are famous mainly for standing in for Kraftwerk.
+- [Why do animatronics look wrong?](https://animatronic.cold.fyi/skin/): A face is one continuous sheet that moves all over, and a robot's face is a sheet pulled from a handful of points. Builders hide that with layered silicone, human hair and a lot of paint. In 1970 a Japanese professor argued that getting close to human is where the trouble starts, and that movement makes it worse. He suggested aiming lower on purpose.
+- [How do film creatures work?](https://animatronic.cold.fyi/movies/): Most of them are a skeleton, a skin and a crowd of people just out of shot. The shark in *Jaws* ran on hoses, E.T. had 85 moving points and a dozen operators, and the *Jurassic Park* T. rex was a 9,000-pound machine that hated rain. Computers took over the wide shots in 1993, but the puppets still had more minutes in that film than the pixels did.
+- [The big ones](https://animatronic.cold.fyi/stage/): Once a figure is the size of a house, somebody usually has to ride inside it. The arena dinosaurs of *Walking with Dinosaurs* had a driver at their feet and two puppeteers in the stands, and Broadway's King Kong needed about 15 people. Museums got their robot dinosaurs in the 1980s and argued about them. In Nantes, a 12-meter wooden elephant takes 50 passengers for a walk.
+- [What goes wrong with an animatronic?](https://animatronic.cold.fyi/breaks/): Nearly everything, sooner or later. Seals leak, bearings wear and skins get dirty, so the working figures are opened up and looked over all year round. The famous failures are the ones with an audience: a Lincoln that broke his chairs, a dragon that burned, a stuntman that missed, and a yeti that has stood almost still for most of 20 years.
+- [Why are people scared of animatronics?](https://animatronic.cold.fyi/fear/): The best evidence comes from clowns, which share the problem: a fixed face that tells you nothing about what is behind it. In a study of 528 people afraid of clowns, hidden emotion came first among the causes and a bad experience came last. A video game made by one man in 2014 turned the same unease into a franchise, and its first film opened to $130 million worldwide.
+- [Who builds animatronics today, and what do they cost?](https://animatronic.cold.fyi/now/): A small number of workshops build the elaborate figures, and a Chinese city full of factories turns out dinosaurs by the hundred. A figure can cost a couple of thousand dollars or more than a million. The newest ones at Disney's parks have left the stage: a snowman that learned to walk in a computer simulation, and a stunt robot that is thrown 65 feet into the air.
+
+## Tools and data
+- Animatronics and automata, by name: https://animatronic.cold.fyi/figures/ (data https://animatronic.cold.fyi/figures.json)
+- Animatronics in numbers: prices, sizes and movements: https://animatronic.cold.fyi/numbers/ (data https://animatronic.cold.fyi/numbers.json)
+- https://animatronic.cold.fyi/sections.json, https://animatronic.cold.fyi/sources.json, https://animatronic.cold.fyi/timeline.json
+- Everything on one page: https://animatronic.cold.fyi/all/
+
+## Sister guides
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how a phone got its noise
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://click.cold.fyi/ - The Click: how music, film and shows keep time
+- https://horn.cold.fyi/ - The Horn: how horns work and what they mean
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

@@ -1,0 +1,92 @@
+[
+ {
+  "name": "Bruce, the Jaws shark",
+  "year": "1975",
+  "maker": "Joe Alves and Bob Mattey",
+  "where": "Academy Museum, Los Angeles (fourth cast)",
+  "kind": "Film",
+  "detail": "Three mechanical sharks played it. The survivor is a 25-foot cast from the same mold.",
+  "source_url": "https://www.academymuseum.org/en/collection/bruce-the-shark-jaws"
+ },
+ {
+  "name": "E.T.",
+  "year": "1982",
+  "maker": "Carlo Rambaldi",
+  "where": "Sold at auction in 2022",
+  "kind": "Film",
+  "detail": "85 points of movement, 12 operators and four heads.",
+  "source_url": "https://www.upi.com/Entertainment_News/2022/12/20/et-extra-terrestrial-model-auction-juliens/6181671586867/"
+ },
+ {
+  "name": "Gizmo",
+  "year": "1984",
+  "maker": "Chris Walas",
+  "where": "Gremlins",
+  "kind": "Film",
+  "detail": "Twelve versions were built, each for a certain shot or emotion. The small one kept breaking.",
+  "source_url": "https://content.time.com/time/subscriber/article/0,33009,951161-4,00.html"
+ },
+ {
+  "name": "Jurassic Park T. rex",
+  "year": "1993",
+  "maker": "Stan Winston Studio",
+  "where": "Jurassic Park",
+  "kind": "Film",
+  "detail": "40 feet, 9,000 pounds, and unhappy in the rain.",
+  "source_url": "https://www.techradar.com/news/world-of-tech/cgi-pah-watch-how-engineers-built-jurassic-park-s-40-foot-9-000lbs-t-rex-1143024"
+ },
+ {
+  "name": "Babe",
+  "year": "1995",
+  "maker": "Jim Henson's Creature Shop",
+  "where": "Babe",
+  "kind": "Film",
+  "detail": "One animatronic pig among 48 real ones.",
+  "source_url": "https://www.mentalfloss.com/entertainment/movies/15-fun-facts-about-babe"
+ },
+ {
+  "name": "King Kong Encounter",
+  "year": "1986",
+  "maker": "Bob Gurr and Sequoia Creative",
+  "where": "Universal Studios Hollywood",
+  "kind": "Park",
+  "detail": "30 feet tall, seven tons, banana breath. Destroyed by fire in 2008.",
+  "source_url": "https://en.wikipedia.org/wiki/King_Kong_Encounter"
+ },
+ {
+  "name": "Dinamation's robot dinosaurs",
+  "year": "1982",
+  "maker": "Dinamation International",
+  "where": "Museums worldwide",
+  "kind": "Museum",
+  "detail": "Air-powered dinosaurs that toured museums until the company closed in 2001.",
+  "source_url": "https://en.wikipedia.org/wiki/Dinamation"
+ },
+ {
+  "name": "Arena Brachiosaurus",
+  "year": "2007",
+  "maker": "Creature Technology Company",
+  "where": "Walking with Dinosaurs - The Arena Spectacular",
+  "kind": "Stage",
+  "detail": "36 feet tall, with a driver at its feet and two puppeteers in the stands.",
+  "source_url": "https://blooloop.com/?p=53436"
+ },
+ {
+  "name": "King Kong on Broadway",
+  "year": "2018",
+  "maker": "Sonny Tilders, Creature Technology Company",
+  "where": "Broadway Theatre, New York",
+  "kind": "Stage",
+  "detail": "Ten performers on the limbs, three operators on the face, 16 microprocessors inside.",
+  "source_url": "https://plsn.com/?p=299637"
+ },
+ {
+  "name": "Grand Éléphant",
+  "year": "2007",
+  "maker": "La Machine",
+  "where": "Nantes, France",
+  "kind": "Stage",
+  "detail": "A 12-meter walking elephant that carries 50 passengers.",
+  "source_url": "https://www.lesmachines-nantes.fr/presse-2/dp-machines_2019_gb_bd-2"
+ }
+]

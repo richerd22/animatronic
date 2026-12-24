@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Ben Franklin's movements",
+  "year": "1982",
+  "kind": "Count",
+  "figure": "about 40",
+  "detail": "WDW News Today, for one scene of The American Adventure.",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "name": "Motors in Hanson's Einstein head",
+  "year": "2007",
+  "kind": "Count",
+  "figure": "33",
+  "detail": "Design News. The whole head needs 10 watts.",
+  "source_url": "https://www.designnews.com/robotics/humanoid-robots-put-best-faces-forward"
+ },
+ {
+  "name": "Lincoln's movements",
+  "year": "1964",
+  "kind": "Count",
+  "figure": "57",
+  "detail": "WDW News Today. 22 of them are in the head.",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "name": "Outer skin of a robot face",
+  "year": "2010",
+  "kind": "Size",
+  "figure": "under 1/8 inch",
+  "detail": "Disney's patent application, for a typical outer layer.",
+  "source_url": "https://uspto.report/patent/app/20110087354"
+ },
+ {
+  "name": "Planned price of a small Hanson robot, limited edition",
+  "year": "2007",
+  "kind": "Price",
+  "figure": "roughly $10,000",
+  "detail": "David Hanson, to Design News.",
+  "source_url": "https://www.designnews.com/robotics/humanoid-robots-put-best-faces-forward"
+ },
+ {
+  "name": "Motors in Sophia's head",
+  "year": "2016",
+  "kind": "Count",
+  "figure": "32",
+  "detail": "Added up from a research paper: 5 brow, 11 eyes, 2 nose, 14 mouth.",
+  "source_url": "https://arxiv.org/pdf/2402.06978"
+ }
+]

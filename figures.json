@@ -1,0 +1,488 @@
+[
+ {
+  "name": "The Elephant Clock",
+  "year": "1206",
+  "maker": "Ismail al-Jazari",
+  "where": "Artuqid court, Diyarbakir",
+  "kind": "Clockwork",
+  "detail": "A water clock whose driver struck the elephant on the half hour.",
+  "source_url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics"
+ },
+ {
+  "name": "The Digesting Duck",
+  "year": "1738",
+  "maker": "Jacques de Vaucanson",
+  "where": "Paris",
+  "kind": "Clockwork",
+  "detail": "A gilded copper duck that seemed to digest grain. The droppings were loaded beforehand.",
+  "source_url": "https://en.wikipedia.org/wiki/Digesting_Duck"
+ },
+ {
+  "name": "The Flute Player",
+  "year": "1738",
+  "maker": "Jacques de Vaucanson",
+  "where": "Paris",
+  "kind": "Clockwork",
+  "detail": "Really played its flute, with bellows for lungs and a movable tongue.",
+  "source_url": "https://www.aps.org/publications/apsnews/201802/history.cfm"
+ },
+ {
+  "name": "The Musician",
+  "year": "1774",
+  "maker": "Pierre Jaquet-Droz, Henri-Louis Jaquet-Droz and Jean-Frederic Leschot",
+  "where": "Neuchatel, Switzerland",
+  "kind": "Clockwork",
+  "detail": "An organ player with a mechanism of about 2,500 parts.",
+  "source_url": "https://historyofinformation.com/detail.php?entryid=4350"
+ },
+ {
+  "name": "The Writer",
+  "year": "1774",
+  "maker": "Pierre Jaquet-Droz, Henri-Louis Jaquet-Droz and Jean-Frederic Leschot",
+  "where": "Neuchatel, Switzerland",
+  "kind": "Clockwork",
+  "detail": "A boy of about 6,000 parts who writes up to 40 characters with a quill.",
+  "source_url": "https://historyofinformation.com/detail.php?entryid=4350"
+ },
+ {
+  "name": "Tea-serving doll",
+  "year": "1796",
+  "maker": "Drawn by Hosokawa Hanzo",
+  "where": "Japan",
+  "kind": "Clockwork",
+  "detail": "Rolls forward when a cup is placed on its tray and stops when the cup is lifted. Year is that of the manual Karakuri zui.",
+  "source_url": "https://otonanokagaku.net/english/products/edo/highlight.html"
+ },
+ {
+  "name": "Hupfeld Phonoliszt-Violina",
+  "year": "1908 circa",
+  "maker": "Ludwig Hupfeld",
+  "where": "Leipzig, Germany",
+  "kind": "Band",
+  "detail": "Three real violins and a self-playing piano, worked by air from a paper roll.",
+  "source_url": "https://cacm.acm.org/blogcacm/technical-marvels-part-6-musical-automatons"
+ },
+ {
+  "name": "Elektro",
+  "year": "1939",
+  "maker": "Westinghouse",
+  "where": "Mansfield Memorial Museum, Ohio",
+  "kind": "Robot",
+  "detail": "A seven-foot man with a 700-word recorded vocabulary and a smoking habit.",
+  "source_url": "https://spectrum.ieee.org/tech-history/dawn-of-electronics/elektro-the-motoman-had-the-biggest-brain-at-the-1939-worlds-fair.amp.html"
+ },
+ {
+  "name": "Sparko",
+  "year": "1940",
+  "maker": "Westinghouse",
+  "where": "New York World's Fair",
+  "kind": "Robot",
+  "detail": "Elektro's robot dog. Could bark, sit and beg.",
+  "source_url": "https://historyofinformation.com/detail.php?id=3129"
+ },
+ {
+  "name": "Project Little Man",
+  "year": "1951",
+  "maker": "Roger Broggie and Wathel Rogers",
+  "where": "Walt Disney's studio, California",
+  "kind": "Robot",
+  "detail": "A nine-inch dancer that copied Buddy Ebsen. Put on hold for Disneyland.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "name": "Enchanted Tiki Room",
+  "year": "1963",
+  "maker": "WED Enterprises",
+  "where": "Disneyland, California",
+  "kind": "Park",
+  "detail": "More than 200 birds, flowers and tiki gods cued by sound on tape.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "name": "Great Moments with Mr. Lincoln",
+  "year": "1964",
+  "maker": "WED Enterprises",
+  "where": "New York World's Fair, then Disneyland",
+  "kind": "Park",
+  "detail": "A mechanical president with a face from an 1860 life mask. By one count 57 movements, 22 of them in the head.",
+  "source_url": "https://www.waltdisney.org/blog/look-closer-great-moments-mr-lincoln"
+ },
+ {
+  "name": "Osaka Expo smiling robot",
+  "year": "1970",
+  "maker": "Not named by Mori",
+  "where": "World Expo, Osaka",
+  "kind": "Robot",
+  "detail": "29 pairs of artificial muscles in the face, all to smile at the right speed.",
+  "source_url": "https://spectrum.ieee.org/the-uncanny-valley"
+ },
+ {
+  "name": "The Gunslinger",
+  "year": "1973",
+  "maker": "Michael Crichton, played by Yul Brynner",
+  "where": "Westworld",
+  "kind": "Film",
+  "detail": "A theme park robot built to lose gunfights, until it doesn't.",
+  "source_url": "https://editorial.rottentomatoes.com/article/the-best-killer-robots/"
+ },
+ {
+  "name": "Bruce, the Jaws shark",
+  "year": "1975",
+  "maker": "Joe Alves and Bob Mattey",
+  "where": "Academy Museum, Los Angeles (fourth cast)",
+  "kind": "Film",
+  "detail": "Three mechanical sharks played it. The survivor is a 25-foot cast from the same mold.",
+  "source_url": "https://www.academymuseum.org/en/collection/bruce-the-shark-jaws"
+ },
+ {
+  "name": "Dolli Dimples",
+  "year": "1977 circa",
+  "maker": "Pizza Time Theatre",
+  "where": "San Jose, California",
+  "kind": "Pizza",
+  "detail": "A singing hippo, one of the rotating special guests.",
+  "source_url": "https://spectrum.ieee.org/chuck-e-cheese-animatronics"
+ },
+ {
+  "name": "Pizza Time Theatre portrait show",
+  "year": "1977",
+  "maker": "Cyan Engineering for Atari",
+  "where": "San Jose, California",
+  "kind": "Pizza",
+  "detail": "Robots in giant picture frames on the dining room walls, doing songs and comedy routines.",
+  "source_url": "https://www.mentalfloss.com/food/restaurants/chuck-e-cheeseshowbiz-pizza-robot-wars"
+ },
+ {
+  "name": "Kraftwerk's robots",
+  "year": "1978",
+  "maker": "Kraftwerk",
+  "where": "Dusseldorf, Germany",
+  "kind": "Band",
+  "detail": "Doubles of the four musicians, first seen as mannequins in the year of The Man-Machine.",
+  "source_url": "https://artsandculture.google.com/story/zwWBiYOKY30-Ug"
+ },
+ {
+  "name": "The Rock-afire Explosion",
+  "year": "1980",
+  "maker": "Creative Engineering",
+  "where": "ShowBiz Pizza Place, first in Kansas City, Missouri",
+  "kind": "Pizza",
+  "detail": "A gorilla, a mouse, bears and a dog on drums. 280 shows were built by 1983.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Ben Franklin",
+  "year": "1982",
+  "maker": "Walt Disney's Imagineers",
+  "where": "The American Adventure, Epcot",
+  "kind": "Park",
+  "detail": "About 40 separate movements in one scene.",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "name": "Dinamation's robot dinosaurs",
+  "year": "1982",
+  "maker": "Dinamation International",
+  "where": "Museums worldwide",
+  "kind": "Museum",
+  "detail": "Air-powered dinosaurs that toured museums until the company closed in 2001.",
+  "source_url": "https://en.wikipedia.org/wiki/Dinamation"
+ },
+ {
+  "name": "E.T.",
+  "year": "1982",
+  "maker": "Carlo Rambaldi",
+  "where": "Sold at auction in 2022",
+  "kind": "Film",
+  "detail": "85 points of movement, 12 operators and four heads.",
+  "source_url": "https://www.upi.com/Entertainment_News/2022/12/20/et-extra-terrestrial-model-auction-juliens/6181671586867/"
+ },
+ {
+  "name": "Gizmo",
+  "year": "1984",
+  "maker": "Chris Walas",
+  "where": "Gremlins",
+  "kind": "Film",
+  "detail": "Twelve versions were built, each for a certain shot or emotion. The small one kept breaking.",
+  "source_url": "https://content.time.com/time/subscriber/article/0,33009,951161-4,00.html"
+ },
+ {
+  "name": "Billy Bob's Wonderland band",
+  "year": "1986",
+  "maker": "Creative Engineering",
+  "where": "Barboursville, West Virginia",
+  "kind": "Pizza",
+  "detail": "A Rock-afire Explosion that never left the pizza business.",
+  "source_url": "https://billybobs-wonderland.com/about-us"
+ },
+ {
+  "name": "King Kong Encounter",
+  "year": "1986",
+  "maker": "Bob Gurr and Sequoia Creative",
+  "where": "Universal Studios Hollywood",
+  "kind": "Park",
+  "detail": "30 feet tall, seven tons, banana breath. Destroyed by fire in 2008.",
+  "source_url": "https://en.wikipedia.org/wiki/King_Kong_Encounter"
+ },
+ {
+  "name": "Wicked Witch",
+  "year": "1989",
+  "maker": "Walt Disney's Imagineers",
+  "where": "The Great Movie Ride, Florida",
+  "kind": "Park",
+  "detail": "The first of Disney's A-100 figures, with joints that give a little.",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "name": "Munch's Make Believe Band",
+  "year": "1990",
+  "maker": "ShowBiz Pizza Time",
+  "where": "Chuck E. Cheese restaurants",
+  "kind": "Pizza",
+  "detail": "The Rock-afire machinery with new characters on the outside.",
+  "source_url": "https://www.mentalfloss.com/food/restaurants/chuck-e-cheeseshowbiz-pizza-robot-wars"
+ },
+ {
+  "name": "Jurassic Park T. rex",
+  "year": "1993",
+  "maker": "Stan Winston Studio",
+  "where": "Jurassic Park",
+  "kind": "Film",
+  "detail": "40 feet, 9,000 pounds, and unhappy in the rain.",
+  "source_url": "https://www.techradar.com/news/world-of-tech/cgi-pah-watch-how-engineers-built-jurassic-park-s-40-foot-9-000lbs-t-rex-1143024"
+ },
+ {
+  "name": "Babe",
+  "year": "1995",
+  "maker": "Jim Henson's Creature Shop",
+  "where": "Babe",
+  "kind": "Film",
+  "detail": "One animatronic pig among 48 real ones.",
+  "source_url": "https://www.mentalfloss.com/entertainment/movies/15-fun-facts-about-babe"
+ },
+ {
+  "name": "Captured! By Robots",
+  "year": "1996",
+  "maker": "Jay Vance",
+  "where": "United States",
+  "kind": "Band",
+  "detail": "One man in shackles with GTRBOT666 and DRMBOT0110.",
+  "source_url": "https://www.synthtopia.com/content/2004/02/19/captured-by-robots/"
+ },
+ {
+  "name": "Hong Kong mall conductor",
+  "year": "1998 circa",
+  "maker": "Sally Industries",
+  "where": "Hong Kong",
+  "kind": "Museum",
+  "detail": "A symphony conductor for a six-story shopping mall, priced as high as $75,000.",
+  "source_url": "https://csmonitor.com/1998/0714/071498.home.home.2.html"
+ },
+ {
+  "name": "Spinosaurus",
+  "year": "2001",
+  "maker": "Stan Winston Studio",
+  "where": "Jurassic Park III",
+  "kind": "Film",
+  "detail": "The largest animatronic made for a film, at 25,000 pounds by Guinness's figure. Built to work under water.",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/693107-largest-animatronic-created-for-a-film"
+ },
+ {
+  "name": "Lucky the Dinosaur",
+  "year": "2003",
+  "maker": "Walt Disney Imagineering",
+  "where": "Disney parks",
+  "kind": "Park",
+  "detail": "A green dinosaur about eight feet tall that pulled a flower cart among the visitors.",
+  "source_url": "https://en.wikipedia.org/wiki/Animatronics"
+ },
+ {
+  "name": "Expedition Everest yeti",
+  "year": "2006",
+  "maker": "Walt Disney Imagineering",
+  "where": "Disney's Animal Kingdom, Florida",
+  "kind": "Park",
+  "detail": "Stopped moving within months and has stood under strobe lights since, as Disco Yeti.",
+  "source_url": "https://insidethemagic.net/?p=848325"
+ },
+ {
+  "name": "Arena Brachiosaurus",
+  "year": "2007",
+  "maker": "Creature Technology Company",
+  "where": "Walking with Dinosaurs - The Arena Spectacular",
+  "kind": "Stage",
+  "detail": "36 feet tall, with a driver at its feet and two puppeteers in the stands.",
+  "source_url": "https://blooloop.com/?p=53436"
+ },
+ {
+  "name": "Einstein head",
+  "year": "2007",
+  "maker": "David Hanson",
+  "where": "Hanson Robotics",
+  "kind": "Robot",
+  "detail": "33 servo motors behind the face, powered by eight AA batteries.",
+  "source_url": "https://www.designnews.com/robotics/humanoid-robots-put-best-faces-forward"
+ },
+ {
+  "name": "Grand Éléphant",
+  "year": "2007",
+  "maker": "La Machine",
+  "where": "Nantes, France",
+  "kind": "Stage",
+  "detail": "A 12-meter walking elephant that carries 50 passengers.",
+  "source_url": "https://www.lesmachines-nantes.fr/presse-2/dp-machines_2019_gb_bd-2"
+ },
+ {
+  "name": "Stickboy",
+  "year": "2007",
+  "maker": "Frank Barnes and collaborators",
+  "where": "Berlin, Germany",
+  "kind": "Band",
+  "detail": "Compressorhead's four-armed drummer, with a small assistant on the hi-hat.",
+  "source_url": "https://www.stuff.tv/?p=175753"
+ },
+ {
+  "name": "Fingers",
+  "year": "2009",
+  "maker": "Frank Barnes and collaborators",
+  "where": "Berlin, Germany",
+  "kind": "Band",
+  "detail": "Compressorhead's guitarist, on a Gibson Flying V. Credited with 78 fingers by most and 76 by one arts festival.",
+  "source_url": "https://rijeka2020.eu/en/?p=34765"
+ },
+ {
+  "name": "Pat Metheny's Orchestrion",
+  "year": "2010",
+  "maker": "Pat Metheny, Eric Singer, Ken Caulkins and others",
+  "where": "United States",
+  "kind": "Band",
+  "detail": "A roomful of self-playing acoustic instruments built around a Yamaha Disklavier.",
+  "source_url": "https://www.soundonsound.com/people/pat-methenys-orchestrion"
+ },
+ {
+  "name": "The Trons",
+  "year": "2010",
+  "maker": "Greg Locke",
+  "where": "Hamilton, New Zealand",
+  "kind": "Band",
+  "detail": "Four robots made from Meccano, fencing wire and nuts and bolts. The year is that of their CD and DVD set.",
+  "source_url": "https://www.rnz.co.nz/collections/robots/robot-music"
+ },
+ {
+  "name": "Bones",
+  "year": "2012",
+  "maker": "Frank Barnes and collaborators",
+  "where": "Berlin, Germany",
+  "kind": "Band",
+  "detail": "Compressorhead's bassist, mounted on treads and playing an unmodified bass.",
+  "source_url": "https://hackaday.com/2013/01/06/who-would-win-in-a-fight-robot-lemmy-or-robot-god"
+ },
+ {
+  "name": "Z-Machines",
+  "year": "2013",
+  "maker": "Kenjiro Matsuo and a team of roboticists",
+  "where": "Japan",
+  "kind": "Band",
+  "detail": "A trio with a 78-fingered guitarist, a many-armed drummer and a keyboard player that fires lasers.",
+  "source_url": "https://exclaim.ca/music/article/squarepusher_x_z-machines-music_for_robots"
+ },
+ {
+  "name": "Sophia",
+  "year": "2016",
+  "maker": "Hanson Robotics",
+  "where": "Touring",
+  "kind": "Robot",
+  "detail": "32 motors in the head, 11 of them for the eyes and eyelids.",
+  "source_url": "https://arxiv.org/pdf/2402.06978"
+ },
+ {
+  "name": "Shaman of Songs",
+  "year": "2017",
+  "maker": "Walt Disney Imagineering",
+  "where": "Na'vi River Journey, Florida",
+  "kind": "Park",
+  "detail": "Nearly 10 feet tall. Disney called her its most advanced figure when the ride opened.",
+  "source_url": "https://www.wdwmagic.com/attractions/navi-river-journey/news/01may2017-video---disneys-most-sophisticated-animatronic-is-part-of-navi-river-journey-in-pandora---the-world-of-avatar.htm"
+ },
+ {
+  "name": "King Kong on Broadway",
+  "year": "2018",
+  "maker": "Sonny Tilders, Creature Technology Company",
+  "where": "Broadway Theatre, New York",
+  "kind": "Stage",
+  "detail": "Ten performers on the limbs, three operators on the face, 16 microprocessors inside.",
+  "source_url": "https://plsn.com/?p=299637"
+ },
+ {
+  "name": "Double-size Diplodocus",
+  "year": "2019 circa",
+  "maker": "A Zigong dinosaur workshop",
+  "where": "Ankara, Turkey",
+  "kind": "Museum",
+  "detail": "23 meters tall with a 66-meter spine, twice the size of the animal.",
+  "source_url": "https://archive.shine.cn/business/benchmark/Roaring-animatronic-dinosaur-industry/shdaily.shtml"
+ },
+ {
+  "name": "Spider-Man stunt robot",
+  "year": "2021",
+  "maker": "Walt Disney Imagineering",
+  "where": "Disney California Adventure",
+  "kind": "Robot",
+  "detail": "Thrown into the air untethered, it times its own somersaults.",
+  "source_url": "https://www.therobotreport.com/watch-disneylands-spider-man-robot-crash-into-building/"
+ },
+ {
+  "name": "Freddy Fazbear and band",
+  "year": "2023",
+  "maker": "Jim Henson's Creature Shop",
+  "where": "Five Nights at Freddy's",
+  "kind": "Film",
+  "detail": "Physical puppets with spare limbs and universal fittings, several puppeteers to each.",
+  "source_url": "https://nbc.com/nbc-insider/how-they-built-the-animatronics-in-five-nights-at-freddys-movie"
+ },
+ {
+  "name": "Maleficent dragon, Fantasmic!",
+  "year": "2023",
+  "maker": "Disney",
+  "where": "Disneyland, California",
+  "kind": "Park",
+  "detail": "The 45-foot fire-breathing dragon burned during a show on April 22, 2023. The year is that of the fire.",
+  "source_url": "https://news.yahoo.com/disneyland-dragon-catches-fire-during-162941388.html"
+ },
+ {
+  "name": "Northridge residency",
+  "year": "2023",
+  "maker": "Chuck E. Cheese",
+  "where": "Northridge, Los Angeles, California",
+  "kind": "Pizza",
+  "detail": "The first restaurant promised a permanent band when the rest were to go.",
+  "source_url": "https://ca.finance.yahoo.com/news/show-over-munchs-believe-band-032425731.html"
+ },
+ {
+  "name": "Volo Museum Rock-afire Explosion",
+  "year": "2024",
+  "maker": "Creative Engineering",
+  "where": "Volo, Illinois",
+  "kind": "Museum",
+  "detail": "An original band on an enclosed stage in an outdoor courtyard, with a new 13-minute show since June 2026.",
+  "source_url": "https://volofun.com/?p=8184"
+ },
+ {
+  "name": "Olaf",
+  "year": "2026",
+  "maker": "Walt Disney Imagineering",
+  "where": "Disneyland Paris",
+  "kind": "Robot",
+  "detail": "A walking, talking snowman trained in simulation. Fell over on his second day.",
+  "source_url": "https://au.variety.com/2026/digital/news/olaf-robot-malfunction-collapse-disneyland-paris-34833/"
+ },
+ {
+  "name": "Willowdale stage",
+  "year": "2026",
+  "maker": "Chuck E. Cheese",
+  "where": "Toronto, Canada",
+  "kind": "Pizza",
+  "detail": "A petition calls it Canada's last Munch's Make Believe Band. The plaza is the subject of a redevelopment application.",
+  "source_url": "https://www.change.org/p/save-toronto-s-last-chuck-e-cheese-location"
+ }
+]

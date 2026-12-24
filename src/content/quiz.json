@@ -1,0 +1,146 @@
+[
+ {
+  "q": "What did the Edo-period tea-serving doll use for a spring?",
+  "options": [
+   "Whale baleen",
+   "Bamboo",
+   "Sword steel",
+   "Horsehair"
+  ],
+  "answer": 0,
+  "why": "The dolls ran on a wound spring of baleen, with wood and thread doing most of the rest.",
+  "section": "automata"
+ },
+ {
+  "q": "How did Disney's team study the way mouths move?",
+  "options": [
+   "Filming at the zoo",
+   "Watching television with the sound off",
+   "Hiring a dentist",
+   "Copying ventriloquists"
+  ],
+  "answer": 1,
+  "why": "They were building a talking head for a restaurant that never opened.",
+  "section": "disney"
+ },
+ {
+  "q": "What did the Violano-Virtuoso use to add vibrato?",
+  "options": [
+   "A second bow",
+   "A magnet that shook the tailpiece",
+   "A loose string",
+   "A person with a crank"
+  ],
+  "answer": 1,
+  "why": "A large magnet and a weighted lever shook the violin's tailpiece.",
+  "section": "bands"
+ },
+ {
+  "q": "What animal led to Five Nights at Freddy's?",
+  "options": [
+   "A bear",
+   "A fox",
+   "A beaver",
+   "A duck"
+  ],
+  "answer": 2,
+  "why": "Critics said the beaver in Scott Cawthon's earlier family game looked like a scary animatronic.",
+  "section": "fear"
+ },
+ {
+  "q": "What made the Jurassic Park T. rex shudder on set?",
+  "options": [
+   "A software fault",
+   "Soaked foam skin",
+   "Cold hydraulic oil",
+   "Radio interference"
+  ],
+  "answer": 1,
+  "why": "The foam rubber absorbed the rain and threw off the calculations.",
+  "section": "movies"
+ },
+ {
+  "q": "What carries the weight of a big Walking with Dinosaurs dinosaur?",
+  "options": [
+   "Its legs",
+   "A crane",
+   "A motorized chassis",
+   "Helium"
+  ],
+  "answer": 2,
+  "why": "The limbs bear no weight. The body is fixed to a vehicle with a driver inside.",
+  "section": "stage"
+ },
+ {
+  "q": "What did the 1964 Lincoln figure keep breaking?",
+  "options": [
+   "His hat",
+   "His chair",
+   "A microphone",
+   "The curtain"
+  ],
+  "answer": 1,
+  "why": "He would start to stand, have a fit and smash the seat behind him.",
+  "section": "breaks"
+ },
+ {
+  "q": "Which figure cost the most in the price list?",
+  "options": [
+   "A dinosaur on Alibaba",
+   "An off-the-shelf parrot from Garner Holt",
+   "A symphony conductor by Sally in 1998",
+   "A simple Sally figure in 1998"
+  ],
+  "answer": 2,
+  "why": "The conductor for a Hong Kong mall could run to $75,000.",
+  "section": "now"
+ },
+ {
+  "q": "What animal did Nolan Bushnell think he was buying when he ordered the first Chuck E. Cheese costume?",
+  "options": [
+   "A mouse",
+   "A coyote",
+   "A bear",
+   "A raccoon"
+  ],
+  "answer": 1,
+  "why": "The project was called Coyote Pizza. A large gray rat arrived.",
+  "section": "pizza"
+ },
+ {
+  "q": "How many American restaurants has Chuck E. Cheese promised to keep its robots in?",
+  "options": [
+   "One",
+   "Five",
+   "12",
+   "40"
+  ],
+  "answer": 1,
+  "why": "It started with one, in Northridge, California. Fans objected and the number grew.",
+  "section": "curtain"
+ },
+ {
+  "q": "What cued the birds in Disney's 1963 Tiki Room?",
+  "options": [
+   "Punched cards",
+   "Tones on magnetic tape",
+   "A hidden organist",
+   "Radio signals"
+  ],
+  "answer": 1,
+  "why": "Each tone vibrated a reed, which tripped a relay and opened an air valve.",
+  "section": "works"
+ },
+ {
+  "q": "Where did Masahiro Mori first publish The Uncanny Valley?",
+  "options": [
+   "A puppetry journal",
+   "A Tokyo newspaper",
+   "A medical textbook",
+   "An oil company's magazine"
+  ],
+  "answer": 3,
+  "why": "Energy was published by Esso's Japanese arm. Hardly anyone noticed the essay at the time.",
+  "section": "skin"
+ }
+]

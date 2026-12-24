@@ -1,0 +1,346 @@
+[
+ {
+  "name": "Height of the Writer",
+  "year": "1774",
+  "kind": "Size",
+  "figure": "70 cm",
+  "detail": "Wikipedia.",
+  "source_url": "https://en.wikipedia.org/wiki/Jaquet-Droz_automata"
+ },
+ {
+  "name": "Parts in the Writer",
+  "year": "1774",
+  "kind": "Count",
+  "figure": "about 6,000",
+  "detail": "History of Information.",
+  "source_url": "https://historyofinformation.com/detail.php?entryid=4350"
+ },
+ {
+  "name": "Price of the three Jaquet-Droz automata",
+  "year": "1906",
+  "kind": "Price",
+  "figure": "75,000 gold francs",
+  "detail": "Paid by the Neuchatel history and archaeology society, per Wikipedia.",
+  "source_url": "https://en.wikipedia.org/wiki/Jaquet-Droz_automata"
+ },
+ {
+  "name": "Hairs in the Violina's bow",
+  "year": "1908 circa",
+  "kind": "Count",
+  "figure": "1,344 horsehairs",
+  "detail": "Its New York distributor, quoted by collector Rick Crandall.",
+  "source_url": "https://rickcrandall.net/ultimate-music-collectible-automatic-violin-piano/"
+ },
+ {
+  "name": "Elektro's vocabulary",
+  "year": "1939",
+  "kind": "Count",
+  "figure": "about 700 words",
+  "detail": "IEEE Spectrum. All prerecorded.",
+  "source_url": "https://spectrum.ieee.org/tech-history/dawn-of-electronics/elektro-the-motoman-had-the-biggest-brain-at-the-1939-worlds-fair.amp.html"
+ },
+ {
+  "name": "Weight of Elektro's brain",
+  "year": "1939",
+  "kind": "Weight",
+  "figure": "25 kg",
+  "detail": "IEEE Spectrum, for 48 electrical relays.",
+  "source_url": "https://spectrum.ieee.org/tech-history/dawn-of-electronics/elektro-the-motoman-had-the-biggest-brain-at-the-1939-worlds-fair.amp.html"
+ },
+ {
+  "name": "Project Little Man",
+  "year": "1951",
+  "kind": "Size",
+  "figure": "9 inches",
+  "detail": "Walt Disney Family Museum.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "name": "Cast of the Enchanted Tiki Room",
+  "year": "1963",
+  "kind": "Count",
+  "figure": "over 200",
+  "detail": "Walt Disney Family Museum, counting flowers, birds and tiki gods.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "name": "Developing Audio-Animatronics",
+  "year": "1964",
+  "kind": "Price",
+  "figure": "more than $1 million",
+  "detail": "Jim Korkis at MousePlanet, for over a decade of work.",
+  "source_url": "https://mouseplanet.com/great-moments-with-mr-lincoln-and-mr-disney/5568/"
+ },
+ {
+  "name": "Lincoln's movements",
+  "year": "1964",
+  "kind": "Count",
+  "figure": "57",
+  "detail": "WDW News Today. 22 of them are in the head.",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "name": "One Jaws shark",
+  "year": "1975",
+  "kind": "Price",
+  "figure": "about $150,000",
+  "detail": "Time magazine, for each of the three.",
+  "source_url": "https://content.time.com/time/subscriber/article/0,33009,913189-6,00.html"
+ },
+ {
+  "name": "Movements at once in an early Pizza Time show",
+  "year": "1977 circa",
+  "kind": "Count",
+  "figure": "more than 200",
+  "detail": "IEEE Spectrum, for the busiest moments. Programming took about three hours per minute of show.",
+  "source_url": "https://spectrum.ieee.org/chuck-e-cheese-animatronics"
+ },
+ {
+  "name": "Ben Franklin's movements",
+  "year": "1982",
+  "kind": "Count",
+  "figure": "about 40",
+  "detail": "WDW News Today, for one scene of The American Adventure.",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "name": "Creative Engineering staff at its peak",
+  "year": "1983 circa",
+  "kind": "Count",
+  "figure": "325 people",
+  "detail": "Nashville Scene.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Rock-afire Explosion shows built",
+  "year": "1983",
+  "kind": "Count",
+  "figure": "280",
+  "detail": "Nashville Scene, for 1980 to 1983.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "All the Gremlins puppets",
+  "year": "1984",
+  "kind": "Price",
+  "figure": "$1.3 million",
+  "detail": "Time magazine, which called it a bargain.",
+  "source_url": "https://content.time.com/time/subscriber/article/0,33009,951161-4,00.html"
+ },
+ {
+  "name": "Jurassic Park T. rex",
+  "year": "1993",
+  "kind": "Weight",
+  "figure": "9,000 pounds",
+  "detail": "TechRadar, on the Stan Winston School build videos.",
+  "source_url": "https://www.techradar.com/news/world-of-tech/cgi-pah-watch-how-engineers-built-jurassic-park-s-40-foot-9-000lbs-t-rex-1143024"
+ },
+ {
+  "name": "Simple figure from Sally",
+  "year": "1998",
+  "kind": "Price",
+  "figure": "$20,000",
+  "detail": "The Christian Science Monitor, for three or four movements.",
+  "source_url": "https://csmonitor.com/1998/0714/071498.home.home.2.html"
+ },
+ {
+  "name": "Spinosaurus, Jurassic Park III",
+  "year": "2001",
+  "kind": "Weight",
+  "figure": "25,000 pounds",
+  "detail": "Guinness World Records. HowStuffWorks says 24,000.",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/693107-largest-animatronic-created-for-a-film"
+ },
+ {
+  "name": "Mini-stage Rock-afire set",
+  "year": "2002",
+  "kind": "Price",
+  "figure": "$65,000",
+  "detail": "Paid by the owner of a Nashville bowling alley, says the Nashville Scene.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Used Rock-afire set",
+  "year": "2005",
+  "kind": "Price",
+  "figure": "$12,800",
+  "detail": "Paid by collector Travis Schafer to Aaron Fechter, says the Nashville Scene.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Arena Brachiosaurus",
+  "year": "2007",
+  "kind": "Size",
+  "figure": "56 feet nose to tail",
+  "detail": "Production notes published by Blooloop.",
+  "source_url": "https://blooloop.com/?p=53436"
+ },
+ {
+  "name": "Motors in Hanson's Einstein head",
+  "year": "2007",
+  "kind": "Count",
+  "figure": "33",
+  "detail": "Design News. The whole head needs 10 watts.",
+  "source_url": "https://www.designnews.com/robotics/humanoid-robots-put-best-faces-forward"
+ },
+ {
+  "name": "Planned price of a small Hanson robot, limited edition",
+  "year": "2007",
+  "kind": "Price",
+  "figure": "roughly $10,000",
+  "detail": "David Hanson, to Design News.",
+  "source_url": "https://www.designnews.com/robotics/humanoid-robots-put-best-faces-forward"
+ },
+ {
+  "name": "Outer skin of a robot face",
+  "year": "2010",
+  "kind": "Size",
+  "figure": "under 1/8 inch",
+  "detail": "Disney's patent application, for a typical outer layer.",
+  "source_url": "https://uspto.report/patent/app/20110087354"
+ },
+ {
+  "name": "Response time of the Caulkins guitar",
+  "year": "2010",
+  "kind": "Speed",
+  "figure": "under 5 milliseconds",
+  "detail": "Pat Metheny to Sound On Sound.",
+  "source_url": "https://www.soundonsound.com/people/pat-methenys-orchestrion"
+ },
+ {
+  "name": "Garner Holt figures built",
+  "year": "2012",
+  "kind": "Count",
+  "figure": "almost 3,500",
+  "detail": "Garner Holt, on the 35th anniversary of his company.",
+  "source_url": "https://www.inparkmagazine.com/garner-holt-productions-celebrates-thirty-five-years-of-themed-attraction-innovation/amp/"
+ },
+ {
+  "name": "Fingers' fingers",
+  "year": "2013",
+  "kind": "Count",
+  "figure": "78 fingers",
+  "detail": "NPR. The Rijeka 2020 program says 76.",
+  "source_url": "https://www.npr.org/sections/alltechconsidered/2013/09/14/216482747/musical-robots-take-the-stage-for-harmony-not-domination"
+ },
+ {
+  "name": "Repairing one Rock-afire set",
+  "year": "2013",
+  "kind": "Price",
+  "figure": "$20,000 to $30,000",
+  "detail": "Aaron Fechter's estimate, made without seeing the set.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Mach's top speed",
+  "year": "2014",
+  "kind": "Speed",
+  "figure": "over 1,000 beats a minute",
+  "detail": "element14, on the Z-Machines guitarist.",
+  "source_url": "https://community.element14.com/technologies/robotics/b/blog/posts/squarepusher-and-the-z-machines---music-for-robots"
+ },
+ {
+  "name": "A robot singer and an album",
+  "year": "2015",
+  "kind": "Price",
+  "figure": "$318,445",
+  "detail": "The Kickstarter target, reported by The Robot Report.",
+  "source_url": "https://www.therobotreport.com/compressorhead-robot-band-launches-kickstarter-for-album-vocalist/"
+ },
+ {
+  "name": "Calgary Zoo dinosaurs, daily performances",
+  "year": "2015",
+  "kind": "Count",
+  "figure": "about 320 a day",
+  "detail": "Calgary Herald, for each moving dinosaur.",
+  "source_url": "https://www.pressreader.com/canada/calgary-herald/20150328/281676843410856"
+ },
+ {
+  "name": "Compressorhead's height",
+  "year": "2015",
+  "kind": "Size",
+  "figure": "5 feet",
+  "detail": "The Robot Report.",
+  "source_url": "https://www.therobotreport.com/compressorhead-robot-band-launches-kickstarter-for-album-vocalist/"
+ },
+ {
+  "name": "Motors in Sophia's head",
+  "year": "2016",
+  "kind": "Count",
+  "figure": "32",
+  "detail": "Added up from a research paper: 5 brow, 11 eyes, 2 nose, 14 mouth.",
+  "source_url": "https://arxiv.org/pdf/2402.06978"
+ },
+ {
+  "name": "Grand Éléphant rides",
+  "year": "2018",
+  "kind": "Count",
+  "figure": "85,471 rides in a year",
+  "detail": "Les Machines de l'île, 2019 press pack.",
+  "source_url": "https://www.lesmachines-nantes.fr/presse-2/dp-machines_2019_gb_bd-2"
+ },
+ {
+  "name": "King Kong on Broadway",
+  "year": "2018",
+  "kind": "Count",
+  "figure": "more than 45 axes of movement",
+  "detail": "PLSN, a stage lighting trade magazine.",
+  "source_url": "https://plsn.com/?p=299637"
+ },
+ {
+  "name": "Spider-Man stunt robot, height of flight",
+  "year": "2021",
+  "kind": "Size",
+  "figure": "65 feet",
+  "detail": "Gigazine, on test flights. The Robot Report says 85 feet.",
+  "source_url": "https://gigazine.net/gsc_news/en/20211004-disney-robotic-spider-man/"
+ },
+ {
+  "name": "E.T. skeleton at auction",
+  "year": "2022",
+  "kind": "Price",
+  "figure": "$2.56 million",
+  "detail": "Julien's Auctions, reported by UPI. It had cost about $1.5 million to make.",
+  "source_url": "https://www.upi.com/Entertainment_News/2022/12/20/et-extra-terrestrial-model-auction-juliens/6181671586867/"
+ },
+ {
+  "name": "Five Nights at Freddy's opening weekend",
+  "year": "2023",
+  "kind": "Price",
+  "figure": "$130 million",
+  "detail": "Worldwide, reported by Bloody Disgusting.",
+  "source_url": "https://bloody-disgusting.com/movie/3786283/heres-the-full-list-of-box-office-records-the-five-nights-at-freddys-movie-just-shattered/"
+ },
+ {
+  "name": "American Chuck E. Cheese restaurants with a band",
+  "year": "2024",
+  "kind": "Count",
+  "figure": "about 30",
+  "detail": "A company spokesperson in May 2024, down from about 60 the previous November.",
+  "source_url": "https://pressherald.com/?p=7315942"
+ },
+ {
+  "name": "Zigong lantern and dinosaur workers",
+  "year": "2025",
+  "kind": "Count",
+  "figure": "about 100,000",
+  "detail": "People's Daily Online, year-round. Seasonal peak 150,000.",
+  "source_url": "https://en.people.cn/n3/2025/0610/c90000-20325525.html"
+ },
+ {
+  "name": "Custom animatronic figure",
+  "year": "2026",
+  "kind": "Price",
+  "figure": "about $10,000 to well over $1 million",
+  "detail": "Garner Holt Productions, on its own custom work. Undated page read in 2026.",
+  "source_url": "https://garnerholt.com/ghp-inc/about-us/faq.aspx"
+ },
+ {
+  "name": "Life-size dinosaur, factory listing",
+  "year": "2026",
+  "kind": "Price",
+  "figure": "$2,800",
+  "detail": "Alibaba asking price for one to three pieces. Undated listing read in 2026.",
+  "source_url": "https://alibaba.com/product-introduction/Factory-Price-Custom-Dinosaur-Replica-Animatronic_1600201625136.html"
+ }
+]

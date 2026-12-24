@@ -1,0 +1,65 @@
+[
+ {
+  "date": "1975",
+  "label": "Bruce sinks",
+  "detail": "The first of three mechanical sharks for Jaws goes down on its debut.",
+  "source_url": "https://content.time.com/time/subscriber/article/0,33009,913189-6,00.html",
+  "era": "Film"
+ },
+ {
+  "date": "1982",
+  "label": "Dinamation founded",
+  "detail": "Chris Mays and some neighbors start a company that sends robot dinosaurs to museums.",
+  "source_url": "https://en.wikipedia.org/wiki/Dinamation",
+  "era": "Parks"
+ },
+ {
+  "date": "1984-06-08",
+  "label": "Gremlins opens",
+  "detail": "A hundred-odd latex puppets, some with a dozen operators each.",
+  "source_url": "https://catalog.afi.com/Film/68263-GREMLINS?cxt=filmography",
+  "era": "Film"
+ },
+ {
+  "date": "1986-06-14",
+  "label": "King Kong joins the tram tour",
+  "detail": "A 30-foot, seven-ton ape opens at Universal Studios Hollywood.",
+  "source_url": "https://www.thestudiotour.com/wp/studios/universal-studios-hollywood/theme-park/attractions/the-studio-tour/past-studio-tour/king-kong/",
+  "era": "Parks"
+ },
+ {
+  "date": "1993",
+  "label": "Jurassic Park",
+  "detail": "Nine minutes of practical dinosaurs cut together with six minutes of computer ones.",
+  "source_url": "https://www.ilm.com/?p=12537",
+  "era": "Film"
+ },
+ {
+  "date": "2007-01",
+  "label": "Dinosaurs fill arenas",
+  "detail": "Walking with Dinosaurs - The Arena Spectacular opens in Australia.",
+  "source_url": "https://wikipedia.com/wiki/Walking_With_Dinosaurs_The_Live_Experience",
+  "era": "Now"
+ },
+ {
+  "date": "2007",
+  "label": "The elephant walks in Nantes",
+  "detail": "The first machines of Les Machines de l'île come to life.",
+  "source_url": "https://www.lesmachines-nantes.fr/presse-2/dp-machines_2019_gb_bd-2",
+  "era": "Now"
+ },
+ {
+  "date": "2018-11",
+  "label": "King Kong on Broadway",
+  "detail": "A 20-foot puppet with about 15 operators stars in a $35 million musical.",
+  "source_url": "https://www.npr.org/transcripts/664740053",
+  "era": "Now"
+ },
+ {
+  "date": "2022-12",
+  "label": "E.T. is sold",
+  "detail": "The skeleton makes $2.56 million at Julien's Auctions.",
+  "source_url": "https://www.upi.com/Entertainment_News/2022/12/20/et-extra-terrestrial-model-auction-juliens/6181671586867/",
+  "era": "Now"
+ }
+]

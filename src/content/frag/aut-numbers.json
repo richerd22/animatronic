@@ -1,0 +1,66 @@
+[
+ {
+  "name": "Parts in the Writer",
+  "year": "1774",
+  "kind": "Count",
+  "figure": "about 6,000",
+  "detail": "History of Information.",
+  "source_url": "https://historyofinformation.com/detail.php?entryid=4350"
+ },
+ {
+  "name": "Price of the three Jaquet-Droz automata",
+  "year": "1906",
+  "kind": "Price",
+  "figure": "75,000 gold francs",
+  "detail": "Paid by the Neuchatel history and archaeology society, per Wikipedia.",
+  "source_url": "https://en.wikipedia.org/wiki/Jaquet-Droz_automata"
+ },
+ {
+  "name": "Height of the Writer",
+  "year": "1774",
+  "kind": "Size",
+  "figure": "70 cm",
+  "detail": "Wikipedia.",
+  "source_url": "https://en.wikipedia.org/wiki/Jaquet-Droz_automata"
+ },
+ {
+  "name": "Weight of Elektro's brain",
+  "year": "1939",
+  "kind": "Weight",
+  "figure": "25 kg",
+  "detail": "IEEE Spectrum, for 48 electrical relays.",
+  "source_url": "https://spectrum.ieee.org/tech-history/dawn-of-electronics/elektro-the-motoman-had-the-biggest-brain-at-the-1939-worlds-fair.amp.html"
+ },
+ {
+  "name": "Elektro's vocabulary",
+  "year": "1939",
+  "kind": "Count",
+  "figure": "about 700 words",
+  "detail": "IEEE Spectrum. All prerecorded.",
+  "source_url": "https://spectrum.ieee.org/tech-history/dawn-of-electronics/elektro-the-motoman-had-the-biggest-brain-at-the-1939-worlds-fair.amp.html"
+ },
+ {
+  "name": "Project Little Man",
+  "year": "1951",
+  "kind": "Size",
+  "figure": "9 inches",
+  "detail": "Walt Disney Family Museum.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "name": "Cast of the Enchanted Tiki Room",
+  "year": "1963",
+  "kind": "Count",
+  "figure": "over 200",
+  "detail": "Walt Disney Family Museum, counting flowers, birds and tiki gods.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "name": "Developing Audio-Animatronics",
+  "year": "1964",
+  "kind": "Price",
+  "figure": "more than $1 million",
+  "detail": "Jim Korkis at MousePlanet, for over a decade of work.",
+  "source_url": "https://mouseplanet.com/great-moments-with-mr-lincoln-and-mr-disney/5568/"
+ }
+]

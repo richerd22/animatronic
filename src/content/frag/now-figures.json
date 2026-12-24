@@ -1,0 +1,65 @@
+[
+ {
+  "name": "Expedition Everest yeti",
+  "year": "2006",
+  "maker": "Walt Disney Imagineering",
+  "where": "Disney's Animal Kingdom, Florida",
+  "kind": "Park",
+  "detail": "Stopped moving within months and has stood under strobe lights since, as Disco Yeti.",
+  "source_url": "https://insidethemagic.net/?p=848325"
+ },
+ {
+  "name": "Maleficent dragon, Fantasmic!",
+  "year": "2023",
+  "maker": "Disney",
+  "where": "Disneyland, California",
+  "kind": "Park",
+  "detail": "The 45-foot fire-breathing dragon burned during a show on April 22, 2023. The year is that of the fire.",
+  "source_url": "https://news.yahoo.com/disneyland-dragon-catches-fire-during-162941388.html"
+ },
+ {
+  "name": "Spider-Man stunt robot",
+  "year": "2021",
+  "maker": "Walt Disney Imagineering",
+  "where": "Disney California Adventure",
+  "kind": "Robot",
+  "detail": "Thrown into the air untethered, it times its own somersaults.",
+  "source_url": "https://www.therobotreport.com/watch-disneylands-spider-man-robot-crash-into-building/"
+ },
+ {
+  "name": "Olaf",
+  "year": "2026",
+  "maker": "Walt Disney Imagineering",
+  "where": "Disneyland Paris",
+  "kind": "Robot",
+  "detail": "A walking, talking snowman trained in simulation. Fell over on his second day.",
+  "source_url": "https://au.variety.com/2026/digital/news/olaf-robot-malfunction-collapse-disneyland-paris-34833/"
+ },
+ {
+  "name": "Lucky the Dinosaur",
+  "year": "2003",
+  "maker": "Walt Disney Imagineering",
+  "where": "Disney parks",
+  "kind": "Park",
+  "detail": "A green dinosaur about eight feet tall that pulled a flower cart among the visitors.",
+  "source_url": "https://en.wikipedia.org/wiki/Animatronics"
+ },
+ {
+  "name": "Double-size Diplodocus",
+  "year": "2019 circa",
+  "maker": "A Zigong dinosaur workshop",
+  "where": "Ankara, Turkey",
+  "kind": "Museum",
+  "detail": "23 meters tall with a 66-meter spine, twice the size of the animal.",
+  "source_url": "https://archive.shine.cn/business/benchmark/Roaring-animatronic-dinosaur-industry/shdaily.shtml"
+ },
+ {
+  "name": "Hong Kong mall conductor",
+  "year": "1998 circa",
+  "maker": "Sally Industries",
+  "where": "Hong Kong",
+  "kind": "Museum",
+  "detail": "A symphony conductor for a six-story shopping mall, priced as high as $75,000.",
+  "source_url": "https://csmonitor.com/1998/0714/071498.home.home.2.html"
+ }
+]

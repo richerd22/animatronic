@@ -1,0 +1,37 @@
+[
+ {
+  "date": "1969",
+  "label": "Movements go on disk",
+  "detail": "Disney starts recording figure movements to computer disk with its Digital Animation Control System.",
+  "source_url": "https://archive.wdwnt.com/?p=7822",
+  "era": "Parks"
+ },
+ {
+  "date": "1970",
+  "label": "The uncanny valley",
+  "detail": "Masahiro Mori publishes his essay in Energy, a magazine from Esso's Japanese arm.",
+  "source_url": "https://spectrum.ieee.org/automaton/robotics/humanoids/an-uncanny-mind-masahiro-mori-on-the-uncanny-valley",
+  "era": "Parks"
+ },
+ {
+  "date": "1989",
+  "label": "The first A-100 figure",
+  "detail": "The Wicked Witch appears in The Great Movie Ride.",
+  "source_url": "https://archive.wdwnt.com/?p=7822",
+  "era": "Parks"
+ },
+ {
+  "date": "2011-04-14",
+  "label": "Skin in layers",
+  "detail": "A Disney application for modeling robot skin, with a different hardness in each layer, is published.",
+  "source_url": "https://uspto.report/patent/app/20110087354",
+  "era": "Now"
+ },
+ {
+  "date": "2012-06",
+  "label": "Mori in English",
+  "detail": "The first English translation he approved is published.",
+  "source_url": "https://spectrum.ieee.org/the-uncanny-valley",
+  "era": "Now"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "term": "Endoskeleton",
+  "definition": "The internal frame of a figure, which decides where it can bend.",
+  "section": "works",
+  "source_url": "https://technav.ieee.org/topic/animatronics/"
+ },
+ {
+  "term": "Compliance",
+  "definition": "Letting a joint give a little, so a figure can move faster and more naturally while staying under control.",
+  "section": "works",
+  "source_url": "https://en.wikipedia.org/wiki/Audio-Animatronics"
+ },
+ {
+  "term": "DACS",
+  "definition": "Digital Animation Control System, Disney's way of storing and playing back figure movements, begun in 1969.",
+  "section": "works",
+  "source_url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "term": "Digital movement",
+  "definition": "In animatronics, a movement with two states, such as an eye open or closed.",
+  "section": "works",
+  "source_url": "https://en.wikipedia.org/wiki/Audio-Animatronics"
+ },
+ {
+  "term": "Bukimi no tani",
+  "definition": "The Japanese phrase usually translated as uncanny valley.",
+  "section": "skin",
+  "source_url": "https://apjjf.org/?p=6766"
+ },
+ {
+  "term": "Frubber",
+  "definition": "The spongy, skin-like rubber Hanson Robotics uses for faces.",
+  "section": "skin",
+  "source_url": "https://earthsky.org/human-world/david-hanson-creates-robots-with-human-faces/"
+ },
+ {
+  "term": "Core",
+  "definition": "The hard inner form a skin is cast around. The gap between core and mold sets the skin's thickness.",
+  "section": "skin",
+  "source_url": "https://uspto.report/patent/app/20110087354"
+ }
+]

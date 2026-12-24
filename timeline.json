@@ -1,0 +1,345 @@
+[
+ {
+  "date": "1206",
+  "label": "Al-Jazari's book",
+  "detail": "He finishes a manual of about fifty devices for the Artuqid ruler Nasr al-Din Mahmud.",
+  "source_url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+  "era": "Clockwork"
+ },
+ {
+  "date": "1738-02-11",
+  "label": "The flute player",
+  "detail": "Vaucanson shows a figure that really plays the flute. It draws crowds for over a year.",
+  "source_url": "https://www.aps.org/apsnews/2018/02/vaucanson-flute-playing-automaton",
+  "era": "Clockwork"
+ },
+ {
+  "date": "1774",
+  "label": "The Writer is finished",
+  "detail": "The Jaquet-Droz workshop completes three automata that still run.",
+  "source_url": "https://historyofinformation.com/detail.php?entryid=4350",
+  "era": "Clockwork"
+ },
+ {
+  "date": "1862",
+  "label": "Welte's orchestrion in London",
+  "detail": "Michael Welte exhibits his self-playing orchestra.",
+  "source_url": "https://pianola.org/history/history_orchestrions.cfm",
+  "era": "Clockwork"
+ },
+ {
+  "date": "1883",
+  "label": "Figures in the window",
+  "detail": "Macy's runs steam-powered figures on a track in its New York Christmas window.",
+  "source_url": "https://www.6sqft.com/?p=7100",
+  "era": "Clockwork"
+ },
+ {
+  "date": "1883",
+  "label": "The music roll",
+  "detail": "Emil Welte patents perforated paper as a replacement for pinned cylinders.",
+  "source_url": "https://welte.ub.uni-freiburg.de/wiki/the_history_of_m._welte_sons",
+  "era": "Clockwork"
+ },
+ {
+  "date": "1910",
+  "label": "The eighth wonder",
+  "detail": "Hupfeld's self-playing violins earn the title at the Brussels world's fair.",
+  "source_url": "https://atlasobscura.com/articles/phonoliszt-violin-self-playing-instruments-player-piano-ludwig-hupfeld",
+  "era": "Clockwork"
+ },
+ {
+  "date": "1951",
+  "label": "Project Little Man",
+  "detail": "Disney's team starts on a nine-inch dancing figure.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc",
+  "era": "Parks"
+ },
+ {
+  "date": "1960-05-20",
+  "label": "The bird patent",
+  "detail": "Wathel Rogers files for a talking bird with its controls hidden in a tree trunk.",
+  "source_url": "https://patentimages.storage.googleapis.com/a6/a1/48/1a4db2d5e37bd7/US3131497.pdf",
+  "era": "Parks"
+ },
+ {
+  "date": "1963",
+  "label": "The Tiki Room opens",
+  "detail": "The first complete Audio-Animatronics show starts at Disneyland.",
+  "source_url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc",
+  "era": "Parks"
+ },
+ {
+  "date": "1964-04",
+  "label": "Lincoln stands up",
+  "detail": "Great Moments with Mr. Lincoln opens at the New York World's Fair.",
+  "source_url": "https://d23.com/a-to-z/audio-animatronics/",
+  "era": "Parks"
+ },
+ {
+  "date": "1964-05-02",
+  "label": "Lincoln's official debut",
+  "detail": "The Illinois pavilion show makes its official debut ten days after the New York World's Fair opens.",
+  "source_url": "https://d23.com/?p=144610",
+  "era": "Parks"
+ },
+ {
+  "date": "1967-05-02",
+  "label": "A registered word",
+  "detail": "Audio-Animatronics becomes a registered US trademark.",
+  "source_url": "https://trademarks.justia.com/721/92/audio-animatronics-72192128.html",
+  "era": "Parks"
+ },
+ {
+  "date": "1969",
+  "label": "Movements go on disk",
+  "detail": "Disney starts recording figure movements to computer disk with its Digital Animation Control System.",
+  "source_url": "https://archive.wdwnt.com/?p=7822",
+  "era": "Parks"
+ },
+ {
+  "date": "1970",
+  "label": "The uncanny valley",
+  "detail": "Masahiro Mori publishes his essay in Energy, a magazine from Esso's Japanese arm.",
+  "source_url": "https://spectrum.ieee.org/automaton/robotics/humanoids/an-uncanny-mind-masahiro-mori-on-the-uncanny-valley",
+  "era": "Parks"
+ },
+ {
+  "date": "1973",
+  "label": "Westworld",
+  "detail": "A theme park robot turns on the guests in Michael Crichton's film.",
+  "source_url": "https://editorial.rottentomatoes.com/article/the-best-killer-robots/",
+  "era": "Film"
+ },
+ {
+  "date": "1975",
+  "label": "Bruce sinks",
+  "detail": "The first of three mechanical sharks for Jaws goes down on its debut.",
+  "source_url": "https://content.time.com/time/subscriber/article/0,33009,913189-6,00.html",
+  "era": "Film"
+ },
+ {
+  "date": "1977-05",
+  "label": "First Pizza Time Theatre",
+  "detail": "Nolan Bushnell opens in San Jose with robots in picture frames. Sources give May 9, 16 and 17.",
+  "source_url": "https://www.chuckecheese.com/whitby-on/our-history",
+  "era": "Pizza"
+ },
+ {
+  "date": "1977-07-16",
+  "label": "Garner Holt starts a company",
+  "detail": "A 16-year-old in San Bernardino, California, founds what becomes one of the biggest animatronics makers.",
+  "source_url": "https://www.inparkmagazine.com/garner-holt-productions-celebrates-thirty-five-years-of-themed-attraction-innovation/amp/",
+  "era": "Parks"
+ },
+ {
+  "date": "1978",
+  "label": "Kraftwerk get doubles",
+  "detail": "Lifelike mannequins of the band appear in the year of The Man-Machine.",
+  "source_url": "https://artsandculture.google.com/story/zwWBiYOKY30-Ug",
+  "era": "Now"
+ },
+ {
+  "date": "1979-06",
+  "label": "Brock signs up",
+  "detail": "Hotel operator Robert Brock agrees to open Pizza Time Theatres in 16 states.",
+  "source_url": "https://www.fastcompany.com/40425172/robots-pizza-and-magic-the-chuck-e-cheese-origin-story?partner=rss",
+  "era": "Pizza"
+ },
+ {
+  "date": "1980-03",
+  "label": "ShowBiz Pizza Place opens",
+  "detail": "The Rock-afire Explosion makes its restaurant debut in Kansas City, Missouri.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html",
+  "era": "Pizza"
+ },
+ {
+  "date": "1982",
+  "label": "Dinamation founded",
+  "detail": "Chris Mays and some neighbors start a company that sends robot dinosaurs to museums.",
+  "source_url": "https://en.wikipedia.org/wiki/Dinamation",
+  "era": "Parks"
+ },
+ {
+  "date": "1984-03",
+  "label": "Pizza Time goes bankrupt",
+  "detail": "ShowBiz takes the company over and completes the merger in 1985.",
+  "source_url": "https://www.fastcompany.com/40425172/robots-pizza-and-magic-the-chuck-e-cheese-origin-story?partner=rss",
+  "era": "Pizza"
+ },
+ {
+  "date": "1984-06-08",
+  "label": "Gremlins opens",
+  "detail": "A hundred-odd latex puppets, some with a dozen operators each.",
+  "source_url": "https://catalog.afi.com/Film/68263-GREMLINS?cxt=filmography",
+  "era": "Film"
+ },
+ {
+  "date": "1986-06-14",
+  "label": "King Kong joins the tram tour",
+  "detail": "A 30-foot, seven-ton ape opens at Universal Studios Hollywood.",
+  "source_url": "https://www.thestudiotour.com/wp/studios/universal-studios-hollywood/theme-park/attractions/the-studio-tour/past-studio-tour/king-kong/",
+  "era": "Parks"
+ },
+ {
+  "date": "1989",
+  "label": "The first A-100 figure",
+  "detail": "The Wicked Witch appears in The Great Movie Ride.",
+  "source_url": "https://archive.wdwnt.com/?p=7822",
+  "era": "Parks"
+ },
+ {
+  "date": "1990",
+  "label": "Concept Unification",
+  "detail": "Rock-afire robots start becoming Munch's Make Believe Band.",
+  "source_url": "https://spectrum.ieee.org/chuck-e-cheese-animatronics",
+  "era": "Pizza"
+ },
+ {
+  "date": "1993",
+  "label": "Jurassic Park",
+  "detail": "Nine minutes of practical dinosaurs cut together with six minutes of computer ones.",
+  "source_url": "https://www.ilm.com/?p=12537",
+  "era": "Film"
+ },
+ {
+  "date": "1996",
+  "label": "Captured! By Robots",
+  "detail": "Jay Vance gives up on human bandmates.",
+  "source_url": "https://www.phoenixnewtimes.com/?p=40487122",
+  "era": "Now"
+ },
+ {
+  "date": "2006",
+  "label": "The yeti stops",
+  "detail": "Expedition Everest opens in Florida and its yeti is still within months.",
+  "source_url": "https://insidethemagic.net/?p=848325",
+  "era": "Parks"
+ },
+ {
+  "date": "2007",
+  "label": "Stickboy",
+  "detail": "The first member of Compressorhead is built.",
+  "source_url": "https://www.stuff.tv/?p=175753",
+  "era": "Now"
+ },
+ {
+  "date": "2007",
+  "label": "The elephant walks in Nantes",
+  "detail": "The first machines of Les Machines de l'île come to life.",
+  "source_url": "https://www.lesmachines-nantes.fr/presse-2/dp-machines_2019_gb_bd-2",
+  "era": "Now"
+ },
+ {
+  "date": "2007-01",
+  "label": "Dinosaurs fill arenas",
+  "detail": "Walking with Dinosaurs - The Arena Spectacular opens in Australia.",
+  "source_url": "https://wikipedia.com/wiki/Walking_With_Dinosaurs_The_Live_Experience",
+  "era": "Now"
+ },
+ {
+  "date": "2011-04-14",
+  "label": "Skin in layers",
+  "detail": "A Disney application for modeling robot skin, with a different hardness in each layer, is published.",
+  "source_url": "https://uspto.report/patent/app/20110087354",
+  "era": "Now"
+ },
+ {
+  "date": "2012-06",
+  "label": "Mori in English",
+  "detail": "The first English translation he approved is published.",
+  "source_url": "https://spectrum.ieee.org/the-uncanny-valley",
+  "era": "Now"
+ },
+ {
+  "date": "2014-08-08",
+  "label": "Five Nights at Freddy's",
+  "detail": "Scott Cawthon releases a game about a night guard and four animatronics.",
+  "source_url": "https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s",
+  "era": "Now"
+ },
+ {
+  "date": "2018-11",
+  "label": "King Kong on Broadway",
+  "detail": "A 20-foot puppet with about 15 operators stars in a $35 million musical.",
+  "source_url": "https://www.npr.org/transcripts/664740053",
+  "era": "Now"
+ },
+ {
+  "date": "2021-06-04",
+  "label": "A robot Spider-Man takes off",
+  "detail": "Avengers Campus opens in California with a stunt robot that flies without a wire.",
+  "source_url": "https://www.therobotreport.com/watch-disneylands-spider-man-robot-crash-into-building/",
+  "era": "Now"
+ },
+ {
+  "date": "2022-06-09",
+  "label": "Spider-Man hits the wall",
+  "detail": "The stunt robot crashes into a building designed to give way.",
+  "source_url": "https://www.therobotreport.com/watch-disneylands-spider-man-robot-crash-into-building/",
+  "era": "Now"
+ },
+ {
+  "date": "2022-12",
+  "label": "E.T. is sold",
+  "detail": "The skeleton makes $2.56 million at Julien's Auctions.",
+  "source_url": "https://www.upi.com/Entertainment_News/2022/12/20/et-extra-terrestrial-model-auction-juliens/6181671586867/",
+  "era": "Now"
+ },
+ {
+  "date": "2023-04-22",
+  "label": "The dragon burns",
+  "detail": "The 45-foot dragon in Fantasmic! catches fire at Disneyland, California.",
+  "source_url": "https://news.yahoo.com/disneyland-dragon-catches-fire-during-162941388.html",
+  "era": "Now"
+ },
+ {
+  "date": "2023-10",
+  "label": "Freddy on film",
+  "detail": "The film version opens to about $130 million worldwide.",
+  "source_url": "https://bloody-disgusting.com/movie/3786283/heres-the-full-list-of-box-office-records-the-five-nights-at-freddys-movie-just-shattered/",
+  "era": "Film"
+ },
+ {
+  "date": "2023-11-02",
+  "label": "The band is retired",
+  "detail": "Chuck E. Cheese says only Northridge, California, will keep its robots.",
+  "source_url": "https://ca.finance.yahoo.com/news/show-over-munchs-believe-band-032425731.html",
+  "era": "Now"
+ },
+ {
+  "date": "2024-05-30",
+  "label": "Five bands reprieved",
+  "detail": "Springfield, Hicksville and Charlotte join Northridge and Nanuet.",
+  "source_url": "https://www.kctv5.com/2024/05/30/some-chuck-e-cheese-locations-will-keep-their-animatronic-bands/",
+  "era": "Now"
+ },
+ {
+  "date": "2026-03-29",
+  "label": "Olaf walks out",
+  "detail": "A free-walking Olaf meets the public at Disneyland Paris, and falls over the next day.",
+  "source_url": "https://au.variety.com/2026/digital/news/olaf-robot-malfunction-collapse-disneyland-paris-34833/",
+  "era": "Now"
+ },
+ {
+  "date": "2026-06-06",
+  "label": "A new Rock-afire show",
+  "detail": "The Volo Museum in Illinois premieres what it calls the first in more than 30 years.",
+  "source_url": "https://volofun.com/?p=8184",
+  "era": "Now"
+ },
+ {
+  "date": "2026-08-07",
+  "label": "Toronto plaza application",
+  "detail": "A city notice covers an application for five buildings of up to 49 stories at the plaza with Canada's last band.",
+  "source_url": "https://secure.toronto.ca/nm/api/individual/notice/7787.do",
+  "era": "Now"
+ },
+ {
+  "date": "2026-08-15",
+  "label": "A yeti reprieve",
+  "detail": "Disney announces that the Expedition Everest yeti will move again.",
+  "source_url": "https://www.wdwmagic.com/attractions/expedition-everest/news/16aug2026-expedition-everest-yeti-getting-fixed-after-nearly-20-years-disney-confirms.htm",
+  "era": "Now"
+ }
+]

@@ -1,0 +1,1964 @@
+[
+ {
+  "n": 1,
+  "key": "aut-heron",
+  "title": "History of Information: Automata Invented by Heron of Alexandria",
+  "url": "https://www.historyofinformation.com/detail.php?id=10"
+ },
+ {
+  "n": 2,
+  "key": "aut-wiki",
+  "title": "Wikipedia: Automaton",
+  "url": "https://en.wikipedia.org/wiki/Automaton"
+ },
+ {
+  "n": 3,
+  "key": "aut-hin",
+  "title": "History Is Now Magazine: Hero of Alexandria, the father of automation",
+  "url": "https://historyisnowmagazine.com/blog/2024/10/8/hero-of-alexandria-the-father-of-automation"
+ },
+ {
+  "n": 4,
+  "key": "aut-heron2",
+  "title": "History of Information: Heron's Bacchus automaton, Marciana manuscript",
+  "url": "https://historyofinformation.com/detail.php?entryid=16"
+ },
+ {
+  "n": 5,
+  "key": "aut-tifo",
+  "title": "Today I Found Out: Hero of Alexandria and His Amazing Machines",
+  "url": "https://www.todayifoundout.com/index.php/2014/02/hero-alexandria-amazing-machines/"
+ },
+ {
+  "n": 6,
+  "key": "aut-hack",
+  "title": "Hackaday: Historical Hackers: Hero Builds Vending Machines",
+  "url": "https://hackaday.com/2021/03/12/historical-hackers-hero-builds-vending-machines"
+ },
+ {
+  "n": 7,
+  "key": "aut-pdr",
+  "title": "Public Domain Review: Manuscript of al-Jazari's Ingenious Mechanical Devices",
+  "url": "https://publicdomainreview.org/collections/arabic-machine-manuscript"
+ },
+ {
+  "n": 8,
+  "key": "aut-natgeo",
+  "title": "National Geographic: Medieval robots?",
+  "url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics"
+ },
+ {
+  "n": 9,
+  "key": "aut-met",
+  "title": "Metropolitan Museum of Art: The Elephant Clock, folio from al-Jazari",
+  "url": "https://metmuseum.org/toah/works-of-art/57.51.23"
+ },
+ {
+  "n": 10,
+  "key": "aut-jazwiki",
+  "title": "Wikipedia: Ismail al-Jazari",
+  "url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari"
+ },
+ {
+  "n": 11,
+  "key": "aut-natgeo2",
+  "title": "National Geographic: Medieval robots? (World History Magazine)",
+  "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics"
+ },
+ {
+  "n": 12,
+  "key": "aut-pdr2",
+  "title": "Public Domain Review: al-Jazari manuscript, collection page",
+  "url": "https://publicdomainreview.org/collection/arabic-machine-manuscript/"
+ },
+ {
+  "n": 13,
+  "key": "aut-natgeo3",
+  "title": "National Geographic: Medieval robots? (July 2020)",
+  "url": "https://www.nationalgeographic.com/history/magazine/2020/07-08/ismail-al-jazari-muslim-inventor-called-father-robotics.html"
+ },
+ {
+  "n": 14,
+  "key": "aut-nippon",
+  "title": "Nippon.com: Karakuri ningyo",
+  "url": "https://www.nippon.com/en/articles/-/12373"
+ },
+ {
+  "n": 15,
+  "key": "aut-mlit",
+  "title": "Japan Ministry of Land, Infrastructure, Transport and Tourism: Karakuri Exhibition Hall",
+  "url": "https://www.mlit.go.jp/tagengo-db/common/001546529.docx"
+ },
+ {
+  "n": 16,
+  "key": "aut-kyoto",
+  "title": "Kyoto University Museum: Mechanisms of a tea serving doll",
+  "url": "https://www.museum.kyoto-u.ac.jp/english/materials/chakumiDolleng.html"
+ },
+ {
+  "n": 17,
+  "key": "aut-aichi",
+  "title": "Aichi Now: Karakuri ningyo",
+  "url": "https://aichinow.pref.aichi.jp/en/columns/detail/287/"
+ },
+ {
+  "n": 18,
+  "key": "aut-otona",
+  "title": "Otona no Kagaku: The Karakuri Mechanical Doll",
+  "url": "https://otonanokagaku.net/english/products/edo/highlight.html"
+ },
+ {
+  "n": 19,
+  "key": "aut-mlit2",
+  "title": "Japan Ministry of Land, Infrastructure, Transport and Tourism: Karakuri dolls (PDF)",
+  "url": "https://www.mlit.go.jp/tagengo-db/common/001561413.pdf"
+ },
+ {
+  "n": 20,
+  "key": "aut-nippon2",
+  "title": "Nippon.com: Japan's Robots: Becoming More Human",
+  "url": "https://nippon.com/en/views/b00907"
+ },
+ {
+  "n": 21,
+  "key": "aut-jt",
+  "title": "The Japan Times: On the cutting edge of Edo tech",
+  "url": "https://japantimes.co.jp/community/1999/10/30/general/on-the-cutting-edge-of-edo-tech"
+ },
+ {
+  "n": 22,
+  "key": "aut-hoi-vau",
+  "title": "History of Information: Vaucanson's automata",
+  "url": "https://historyofinformation.com/detail.php?id=412"
+ },
+ {
+  "n": 23,
+  "key": "aut-duck",
+  "title": "Wikipedia: Digesting Duck",
+  "url": "https://en.wikipedia.org/wiki/Digesting_Duck"
+ },
+ {
+  "n": 24,
+  "key": "aut-aps",
+  "title": "American Physical Society: This Month in Physics History, February 2018",
+  "url": "https://www.aps.org/publications/apsnews/201802/history.cfm"
+ },
+ {
+  "n": 25,
+  "key": "aut-smith",
+  "title": "Smithsonian Magazine: A Brief History of Robot Birds",
+  "url": "https://www.smithsonianmag.com/legacy_blog/a-brief-history-of-robot-birds/"
+ },
+ {
+  "n": 26,
+  "key": "aut-aps2",
+  "title": "American Physical Society: February 11, 1738: Vaucanson exhibits flute-playing automaton",
+  "url": "https://www.aps.org/apsnews/2018/02/vaucanson-flute-playing-automaton"
+ },
+ {
+  "n": 27,
+  "key": "aut-linda",
+  "title": "Linda Hall Library: Jacques de Vaucanson",
+  "url": "https://www.lindahall.org/about/news/scientist-of-the-day/jacques-de-vaucanson/"
+ },
+ {
+  "n": 28,
+  "key": "aut-vauwiki",
+  "title": "Wikipedia: Jacques de Vaucanson",
+  "url": "https://en.wikipedia.org/wiki/Jacques_de_Vaucanson"
+ },
+ {
+  "n": 29,
+  "key": "aut-jdwiki",
+  "title": "Wikipedia: Jaquet-Droz automata",
+  "url": "https://en.wikipedia.org/wiki/Jaquet-Droz_automata"
+ },
+ {
+  "n": 30,
+  "key": "aut-lindajd",
+  "title": "Linda Hall Library: Pierre Jaquet-Droz",
+  "url": "https://www.lindahall.org/about/news/scientist-of-the-day/pierre-jaquet-droz/"
+ },
+ {
+  "n": 31,
+  "key": "aut-hoi-jd",
+  "title": "History of Information: The Jaquet-Droz Automata",
+  "url": "https://historyofinformation.com/detail.php?entryid=4350"
+ },
+ {
+  "n": 32,
+  "key": "aut-ao",
+  "title": "Atlas Obscura: Jaquet-Droz Automata",
+  "url": "https://www.atlasobscura.com/places/jaquet-droz-automata"
+ },
+ {
+  "n": 33,
+  "key": "aut-zme",
+  "title": "ZME Science: The 240 year old ancestor of the modern computer",
+  "url": "https://zmescience.com/other/feature-post/the-240-year-old-beautiful-ancestor-of-the-moderen-computer"
+ },
+ {
+  "n": 34,
+  "key": "aut-loc",
+  "title": "Library of Congress: Highlighting the Holidays: Window Dressing",
+  "url": "https://blogs.loc.gov/loc/2014/12/highlighting-the-holidays-window-dressing/"
+ },
+ {
+  "n": 35,
+  "key": "aut-6sqft",
+  "title": "6sqft: The history of New York City's holiday windows",
+  "url": "https://www.6sqft.com/?p=7100"
+ },
+ {
+  "n": 36,
+  "key": "aut-cbs",
+  "title": "CBS News: Macy's Christmas windows",
+  "url": "https://www.cbsnews.com/news/imiracle-i-revived-on-34th-street"
+ },
+ {
+  "n": 37,
+  "key": "aut-mv",
+  "title": "MediaVillage: The Advent of the Department Store Holiday Windows",
+  "url": "https://www.mediavillage.com/article/historys-moment-in-media-a-new-tradition-is-born-the-advent-of-the-department-store-holiday-windows/amp/"
+ },
+ {
+  "n": 38,
+  "key": "aut-bunk",
+  "title": "Bunk History: Losing Ourselves in Holiday Windows",
+  "url": "https://bunkhistory.org/resources/losing-ourselves-in-holiday-windows"
+ },
+ {
+  "n": 39,
+  "key": "aut-npr",
+  "title": "NPR: America's First Celebrity Robot Is Staging a Comeback",
+  "url": "https://www.npr.org/2012/04/02/149850779/americas-first-celebrity-robot-is-staging-a-comeback"
+ },
+ {
+  "n": 40,
+  "key": "aut-cosmos",
+  "title": "Cosmos: Science history: Elektro the smoking robot",
+  "url": "https://cosmosmagazine.com/technology/science-history-elektro-the-smoking-robot"
+ },
+ {
+  "n": 41,
+  "key": "aut-chm",
+  "title": "Computer History Museum: The Middleton Family at the New York World's Fair",
+  "url": "https://computerhistory.org/?p=4307"
+ },
+ {
+  "n": 42,
+  "key": "aut-rich",
+  "title": "Richland Source: Elektro at 75",
+  "url": "https://www.richlandsource.com/?p=14854"
+ },
+ {
+  "n": 43,
+  "key": "aut-ieee",
+  "title": "IEEE Spectrum: Elektro the Moto-Man Had the Biggest Brain at the 1939 World's Fair",
+  "url": "https://spectrum.ieee.org/tech-history/dawn-of-electronics/elektro-the-motoman-had-the-biggest-brain-at-the-1939-worlds-fair.amp.html"
+ },
+ {
+  "n": 44,
+  "key": "aut-hoi-el",
+  "title": "History of Information: Elektro and Sparko",
+  "url": "https://historyofinformation.com/detail.php?id=3129"
+ },
+ {
+  "n": 45,
+  "key": "aut-pat1",
+  "title": "Google Patents: US 3,131,497, Animated talking figures",
+  "url": "https://patents.google.com/patent/US3131497A/en"
+ },
+ {
+  "n": 46,
+  "key": "aut-pat2",
+  "title": "Google Patents: US 3,246,409, Animated figure",
+  "url": "https://patents.google.com/patent/US3246409A/en"
+ },
+ {
+  "n": 47,
+  "key": "aut-wdfm",
+  "title": "Walt Disney Family Museum: The Early Days of Audio-Animatronics",
+  "url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc"
+ },
+ {
+  "n": 48,
+  "key": "aut-d23",
+  "title": "D23: Audio-Animatronics, Disney A to Z",
+  "url": "https://d23.com/disney-a-to-z/audio-animatronics"
+ },
+ {
+  "n": 49,
+  "key": "aut-allears",
+  "title": "AllEars: the history of Disney's animatronics",
+  "url": "https://allears.net/?p=256414"
+ },
+ {
+  "n": 50,
+  "key": "aut-aawiki",
+  "title": "Wikipedia: Audio-Animatronics",
+  "url": "https://en.wikipedia.org/wiki/Audio-Animatronics"
+ },
+ {
+  "n": 51,
+  "key": "aut-askdave",
+  "title": "D23: Ask Dave, the definition of Audio-Animatronics",
+  "url": "https://d23.com/ask-dave/russell-antelope-california/"
+ },
+ {
+  "n": 52,
+  "key": "aut-pat1pdf",
+  "title": "US Patent Office: 3,131,497, Animated talking figures (PDF)",
+  "url": "https://patentimages.storage.googleapis.com/a6/a1/48/1a4db2d5e37bd7/US3131497.pdf"
+ },
+ {
+  "n": 53,
+  "key": "aut-look",
+  "title": "Walt Disney Family Museum: Look Closer: Great Moments with Mr. Lincoln",
+  "url": "https://www.waltdisney.org/blog/look-closer-great-moments-mr-lincoln"
+ },
+ {
+  "n": 54,
+  "key": "aut-allears-l",
+  "title": "AllEars: Great Moments With Mr. Lincoln at the 1964-1965 World's Fair",
+  "url": "https://allears.net/2024/03/18/disney-at-the-1964-1965-new-york-worlds-fair-great-moments-with-mr-lincoln"
+ },
+ {
+  "n": 55,
+  "key": "aut-mouse",
+  "title": "MousePlanet: Jim Korkis, Great Moments With Mr. Lincoln and Mr. Disney",
+  "url": "https://mouseplanet.com/great-moments-with-mr-lincoln-and-mr-disney/5568/"
+ },
+ {
+  "n": 56,
+  "key": "aut-watson",
+  "title": "Rich Watson: How Walt Disney Resurrected Abraham Lincoln",
+  "url": "https://richwatson.substack.com/p/worldsfair64-how-walt-disney"
+ },
+ {
+  "n": 57,
+  "key": "aut-d23b",
+  "title": "D23: Audio-Animatronics, A to Z entry on Lincoln",
+  "url": "https://d23.com/a-to-z/audio-animatronics/"
+ },
+ {
+  "n": 58,
+  "key": "aut-columbia",
+  "title": "Columbia University: Kathryn Mokrynski, Great Moments with Mr. Lincoln (thesis, 2022)",
+  "url": "https://sites.asit.columbia.edu/wp-content/uploads/sites/29/2022/05/Mokrynski-Kathryn_Final-Thesis.pdf"
+ },
+ {
+  "n": 59,
+  "key": "aut-etym",
+  "title": "Online Etymology Dictionary: animatronic (French edition)",
+  "url": "https://www.etymonline.com/fr/word/animatronic"
+ },
+ {
+  "n": 60,
+  "key": "aut-tm",
+  "title": "Justia Trademarks: AUDIO-ANIMATRONICS, registration 0828370",
+  "url": "https://trademarks.justia.com/721/92/audio-animatronics-72192128.html"
+ },
+ {
+  "n": 61,
+  "key": "aut-allears-g",
+  "title": "AllEars: Disney at the 1964-1965 New York World's Fair",
+  "url": "https://allears.net/?p=15585"
+ },
+ {
+  "n": 62,
+  "key": "wks-technav",
+  "title": "IEEE Technology Navigator: Animatronics",
+  "url": "https://technav.ieee.org/topic/animatronics/"
+ },
+ {
+  "n": 63,
+  "key": "wks-theatrecrafts",
+  "title": "Theatrecrafts: The Enchanted Tiki Room, 1963 to present",
+  "url": "https://www.theatrecrafts.com/pages/?p=14133"
+ },
+ {
+  "n": 64,
+  "key": "wks-robotshop",
+  "title": "RobotShop Community: A Quickstart Guide to Pneumatic Animatronics",
+  "url": "https://community.robotshop.com/tutorials/show/a-quickstart-guide-to-pneumatic-animatronics"
+ },
+ {
+  "n": 65,
+  "key": "wks-jimmy",
+  "title": "IEEE Spectrum: Disney Robot With Air-Water Actuators Shows Off \"Very Fluid\" Motions",
+  "url": "https://spectrum.ieee.org/disney-robot-with-air-water-actuators"
+ },
+ {
+  "n": 66,
+  "key": "wks-wdwnt",
+  "title": "WDW News Today: Audio Animatronics: Inside Out",
+  "url": "https://archive.wdwnt.com/?p=7822"
+ },
+ {
+  "n": 67,
+  "key": "wks-ieeecec",
+  "title": "IEEE Spectrum: Chuck E. Cheese animatronics",
+  "url": "https://spectrum.ieee.org/chuck-e-cheese-animatronics?hp_pos=11"
+ },
+ {
+  "n": 68,
+  "key": "piz-mel",
+  "title": "MEL Magazine: An oral history of the Chuck E. Cheese robots",
+  "url": "https://melmagazine.com/en-us/story/an-oral-history-of-those-creepy-ass-chuck-e-cheese-robots"
+ },
+ {
+  "n": 69,
+  "key": "piz-fast",
+  "title": "Fast Company: Robots, Pizza, And Sensory Overload: The Chuck E. Cheese Origin Story",
+  "url": "https://www.fastcompany.com/40425172/robots-pizza-and-magic-the-chuck-e-cheese-origin-story?partner=rss"
+ },
+ {
+  "n": 70,
+  "key": "wks-swshell",
+  "title": "Stan Winston School forum: Sculptures with Animatronics",
+  "url": "https://forums.stanwinstonschool.com/bestof/like/src?Page=p2"
+ },
+ {
+  "n": 71,
+  "key": "wks-patent",
+  "title": "US patent application 2011/0087354, Disney Enterprises: Modeling Skin-Covered Robotics Devices",
+  "url": "https://uspto.report/patent/app/20110087354"
+ },
+ {
+  "n": 72,
+  "key": "wks-manual",
+  "title": "Creative Engineering: Rock-A-Fire Explosion Service Manual (Internet Archive)",
+  "url": "https://archive.org/download/rock-afire-explosion-service-manual/Rock-afire%20Explosion%20Service%20Manual%20Optimized.pdf"
+ },
+ {
+  "n": 73,
+  "key": "piz-ieee",
+  "title": "IEEE Spectrum: Chuck E. Cheese's animatronics, by Allison Marsh, December 2024",
+  "url": "https://spectrum.ieee.org/chuck-e-cheese-animatronics"
+ },
+ {
+  "n": 74,
+  "key": "piz-tf",
+  "title": "Taylor & Francis: book chapter abstract on Pizza Time Theater",
+  "url": "https://www.taylorfrancis.com/books/9780429423642/chapters/10.1201/9780429423642-34"
+ },
+ {
+  "n": 75,
+  "key": "piz-cechist",
+  "title": "Chuck E. Cheese: Our history",
+  "url": "https://www.chuckecheese.com/whitby-on/our-history"
+ },
+ {
+  "n": 76,
+  "key": "piz-guinness",
+  "title": "Guinness World Records: First videogame-themed restaurant",
+  "url": "https://www.guinnessworldrecords.com/world-records/519039-first-videogame-themed-restaurant"
+ },
+ {
+  "n": 77,
+  "key": "piz-mf",
+  "title": "Mental Floss: The Chuck E. Cheese and ShowBiz Pizza robot wars",
+  "url": "https://www.mentalfloss.com/food/restaurants/chuck-e-cheeseshowbiz-pizza-robot-wars"
+ },
+ {
+  "n": 78,
+  "key": "piz-scene",
+  "title": "Nashville Scene: A hot 1980s band has its final residency in a West Nashville bowling alley, January 31, 2013",
+  "url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "n": 79,
+  "key": "piz-people",
+  "title": "People via Yahoo: Take a look back at Chuck E. Cheese's animatronic bands through the years",
+  "url": "https://sg.news.yahoo.com/look-back-chuck-e-cheeses-222500767.html"
+ },
+ {
+  "n": 80,
+  "key": "piz-usat",
+  "title": "USA Today via Yahoo: The show is over for Munch's Make Believe band at all Chuck E. Cheese locations but one",
+  "url": "https://ca.finance.yahoo.com/news/show-over-munchs-believe-band-032425731.html"
+ },
+ {
+  "n": 81,
+  "key": "piz-herald",
+  "title": "Portland Press Herald: Chuck E. Cheese's animatronic bands to stay at five locations",
+  "url": "https://pressherald.com/?p=7315942"
+ },
+ {
+  "n": 82,
+  "key": "piz-kctv",
+  "title": "KCTV5: Some Chuck E. Cheese locations will keep their animatronic bands, May 30, 2024",
+  "url": "https://www.kctv5.com/2024/05/30/some-chuck-e-cheese-locations-will-keep-their-animatronic-bands/"
+ },
+ {
+  "n": 83,
+  "key": "piz-legacy",
+  "title": "Change.org: Save Toronto's last Chuck E. Cheese location, August 2026",
+  "url": "https://www.change.org/p/save-toronto-s-last-chuck-e-cheese-location"
+ },
+ {
+  "n": 84,
+  "key": "piz-aol",
+  "title": "AOL: Chuck E. Cheese gets a rebrand",
+  "url": "https://www.aol.com/news/chuck-e-cheese-gets-rebrand-132302250.html"
+ },
+ {
+  "n": 85,
+  "key": "piz-peopleuk",
+  "title": "People via Yahoo UK: Chuck E. Cheese is getting rid of the animatronic band at all but these 5 locations",
+  "url": "https://uk.news.yahoo.com/chuck-e-cheese-getting-rid-193845637.html"
+ },
+ {
+  "n": 86,
+  "key": "piz-chicago",
+  "title": "Chuck E. Cheese: The last Chicago-area Chuck E. Cheese to boot the animatronic band, October 24, 2024",
+  "url": "https://www.chuckecheese.com/?p=7050"
+ },
+ {
+  "n": 87,
+  "key": "piz-charlotte",
+  "title": "Yahoo News Canada: Chuck E. Cheese ditching all but 5 bands (Charlotte report)",
+  "url": "https://ca.news.yahoo.com/chuck-e-cheese-ditching-5-100000108.html"
+ },
+ {
+  "n": 88,
+  "key": "piz-syfy",
+  "title": "Syfy Wire: Chuck E. Cheese sets permanent residence for Munch's Make Believe Band",
+  "url": "https://www.syfy.com/index%2ephp/syfy-wire/band-that-inspired-five-nights-at-freddys-playing-northridge-chuck-e-cheese"
+ },
+ {
+  "n": 89,
+  "key": "piz-plaza",
+  "title": "blogTO: 2450 Sheppard Avenue East, August 2026",
+  "url": "https://www.blogto.com/real-estate-toronto/2026/08/2450-sheppard-avenue-east-toronto/"
+ },
+ {
+  "n": 90,
+  "key": "piz-toronto",
+  "title": "City of Toronto: Notice of application, 2450 Sheppard Avenue East, August 7, 2026",
+  "url": "https://secure.toronto.ca/nm/api/individual/notice/7787.do"
+ },
+ {
+  "n": 91,
+  "key": "piz-blogto",
+  "title": "blogTO: Ontario Chuck E. Cheese and the legacy store rumor, February 2025",
+  "url": "https://www.blogto.com/sports_play/2025/02/ontario-chuck-e-cheese-rare-international-designation/"
+ },
+ {
+  "n": 92,
+  "key": "piz-volo",
+  "title": "Volo Museum: The Rock-afire Explosion Lives On",
+  "url": "https://volofun.com/attractions/rock-afire/"
+ },
+ {
+  "n": 93,
+  "key": "piz-screen",
+  "title": "ScreenCrush: The Rock-afire Explosion today",
+  "url": "https://screencrush.com/rock-afire-explosion-band-today/"
+ },
+ {
+  "n": 94,
+  "key": "piz-bbw",
+  "title": "Billy Bob's Wonderland: About us",
+  "url": "https://billybobs-wonderland.com/about-us"
+ },
+ {
+  "n": 95,
+  "key": "piz-extrav",
+  "title": "Volo Museum: The Rock-afire Extravaganza, June 2026",
+  "url": "https://volofun.com/?p=8184"
+ },
+ {
+  "n": 96,
+  "key": "piz-spin",
+  "title": "Spin: Masters of Puppets, the Rock-afire Explosion story, October 2008",
+  "url": "https://www.spinmagazine.com/2008/10/masters-puppets-rock-afire-explosion-story/"
+ },
+ {
+  "n": 97,
+  "key": "bnd-wikicomp",
+  "title": "Wikipedia: Compressorhead",
+  "url": "https://en.wikipedia.org/wiki/Compressorhead"
+ },
+ {
+  "n": 98,
+  "key": "bnd-cacm",
+  "title": "Communications of the ACM: Technical Marvels, Part 6: Musical Automatons",
+  "url": "https://cacm.acm.org/blogcacm/technical-marvels-part-6-musical-automatons"
+ },
+ {
+  "n": 99,
+  "key": "bnd-violano",
+  "title": "Atlas Obscura: Objects of Intrigue: Violano-Virtuoso",
+  "url": "https://www.atlasobscura.com/articles/objects-of-intrigue-violano-virtuoso"
+ },
+ {
+  "n": 100,
+  "key": "bnd-rr",
+  "title": "The Robot Report: Compressorhead Robot Band Launches Kickstarter for Album, Vocalist",
+  "url": "https://www.therobotreport.com/compressorhead-robot-band-launches-kickstarter-for-album-vocalist/"
+ },
+ {
+  "n": 101,
+  "key": "bnd-sonic",
+  "title": "Sonicstate: Pat Metheny's Orchestrion",
+  "url": "https://sonicstate.com/amped/2010/02/09/pat-methenys-orchestrion/"
+ },
+ {
+  "n": 102,
+  "key": "bnd-seewen",
+  "title": "Museum of Music Automatons, Seewen: Orchestrions",
+  "url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/orchestrions.html"
+ },
+ {
+  "n": 103,
+  "key": "bnd-welte",
+  "title": "University of Freiburg: The History of M. Welte & Sons",
+  "url": "https://welte.ub.uni-freiburg.de/wiki/the_history_of_m._welte_sons"
+ },
+ {
+  "n": 104,
+  "key": "bnd-pianola",
+  "title": "The Pianola Institute: Pianola History, Orchestrions",
+  "url": "https://pianola.org/history/history_orchestrions.cfm"
+ },
+ {
+  "n": 105,
+  "key": "bnd-crandall",
+  "title": "Rick Crandall: Ultimate Music Collectible, Automatic Violin-Piano",
+  "url": "https://rickcrandall.net/ultimate-music-collectible-automatic-violin-piano/"
+ },
+ {
+  "n": 106,
+  "key": "bnd-horie",
+  "title": "Horie Orgel Museum: Hupfeld Phonoliszt Violina",
+  "url": "https://horieorgel.museum/collection/hupfeld-phonoliszt-violina"
+ },
+ {
+  "n": 107,
+  "key": "bnd-atlashup",
+  "title": "Atlas Obscura: The Hupfeld Phonoliszt-Violin",
+  "url": "https://atlasobscura.com/articles/phonoliszt-violin-self-playing-instruments-player-piano-ludwig-hupfeld"
+ },
+ {
+  "n": 108,
+  "key": "bnd-crandallpdf",
+  "title": "Rick Crandall: Hupfeld Phonoliszt-Violina (PDF)",
+  "url": "https://www.rickcrandall.net/wp-content/uploads/pdf/47%20Hupfeld%20Phonoliszt%20Violina.pdf"
+ },
+ {
+  "n": 109,
+  "key": "bnd-si",
+  "title": "Smithsonian National Museum of American History: Violano Virtuoso",
+  "url": "https://www.si.edu/object/nmah_605767"
+ },
+ {
+  "n": 110,
+  "key": "bnd-stuff",
+  "title": "Stuff: Robot band delivers authentic heavy metal",
+  "url": "https://www.stuff.tv/?p=175753"
+ },
+ {
+  "n": 111,
+  "key": "bnd-hack",
+  "title": "Hackaday: Who Would Win In A Fight, Robot [Lemmy] Or Robot God?",
+  "url": "https://hackaday.com/2013/01/06/who-would-win-in-a-fight-robot-lemmy-or-robot-god"
+ },
+ {
+  "n": 112,
+  "key": "bnd-rijeka",
+  "title": "Rijeka 2020 European Capital of Culture: Compressorhead",
+  "url": "https://rijeka2020.eu/en/?p=34765"
+ },
+ {
+  "n": 113,
+  "key": "bnd-npr13",
+  "title": "NPR: Musical Robots Take The Stage For Harmony, Not Domination",
+  "url": "https://www.npr.org/sections/alltechconsidered/2013/09/14/216482747/musical-robots-take-the-stage-for-harmony-not-domination"
+ },
+ {
+  "n": 114,
+  "key": "bnd-eng",
+  "title": "Engineering.com: Heavy Metal Robot Band is Building a Lead Singer",
+  "url": "https://www.engineering.com/?p=16423"
+ },
+ {
+  "n": 115,
+  "key": "bnd-nme",
+  "title": "NME: Meet the world's heaviest metal band",
+  "url": "https://www.nme.com/blogs/nme-blogs/meet-the-worlds-heaviest-metal-band-776489"
+ },
+ {
+  "n": 116,
+  "key": "bnd-vicejw",
+  "title": "Vice: Compressorhead and NoMeansNo, John Wright interview",
+  "url": "https://www.vice.com/en/article/compressorhead-nomeansno-johnwright-interview/?nb=1"
+ },
+ {
+  "n": 117,
+  "key": "bnd-exclaim",
+  "title": "Exclaim!: Squarepusher x Z-Machines, Music for Robots",
+  "url": "https://exclaim.ca/music/article/squarepusher_x_z-machines-music_for_robots"
+ },
+ {
+  "n": 118,
+  "key": "bnd-e14",
+  "title": "element14: Squarepusher and the Z-Machines",
+  "url": "https://community.element14.com/technologies/robotics/b/blog/posts/squarepusher-and-the-z-machines---music-for-robots"
+ },
+ {
+  "n": 119,
+  "key": "bnd-npr14",
+  "title": "NPR: The Coming Robot Army Just Wants To Rock",
+  "url": "https://www.npr.org/2014/04/06/298371748/the-coming-robot-army-just-wants-to-rock"
+ },
+ {
+  "n": 120,
+  "key": "bnd-t3",
+  "title": "T3 Australia: Squarepusher's robot bandmates play live",
+  "url": "https://www.pressreader.com/australia/australian-t3/20140701/281633893302223"
+ },
+ {
+  "n": 121,
+  "key": "bnd-vice",
+  "title": "Vice: Squarepusher Makes Music with Robots, for Robots",
+  "url": "https://www.vice.com/en/article/squarepusher-makes-music-with-robots-for-robots"
+ },
+ {
+  "n": 122,
+  "key": "bnd-market",
+  "title": "Marketplace: A guitarist with 78 fingers",
+  "url": "https://www.marketplace.org/2014/05/05/guitarist-78-fingers/"
+ },
+ {
+  "n": 123,
+  "key": "bnd-tpr",
+  "title": "Texas Public Radio / NPR: Man And Machines: Pat Metheny's Orchestrion",
+  "url": "https://www.tpr.org/2010-04-16/man-and-machines-pat-methenys-orchestrion"
+ },
+ {
+  "n": 124,
+  "key": "bnd-sos",
+  "title": "Sound On Sound: Pat Metheny's Orchestrion",
+  "url": "https://www.soundonsound.com/people/pat-methenys-orchestrion"
+ },
+ {
+  "n": 125,
+  "key": "bnd-mpress",
+  "title": "Yamaha: Pat Metheny's Orchestrion press release",
+  "url": "https://usa.yamaha.com/news_events/2010/20100423_pat-methenys-orchestrion-redefines-solo-artistry-and-establishes-new-touchstone-for-innovation-in-music_us.html"
+ },
+ {
+  "n": 126,
+  "key": "bnd-mqa",
+  "title": "Pat Metheny: Orchestrion Q & A",
+  "url": "https://patmetheny.com/orchestrioninfo/qa.cfm"
+ },
+ {
+  "n": 127,
+  "key": "bnd-cmu",
+  "title": "Carnegie Mellon Today: Musicians Who Are Plugged In",
+  "url": "https://www.cmu.edu/cmtoday/issues/july-2010-issue/beyond-the-cut/musicians-who-are-plugged-in/index.html"
+ },
+ {
+  "n": 128,
+  "key": "bnd-pop",
+  "title": "PopMatters: Pat Metheny, Orchestrion",
+  "url": "https://www.popmatters.com/123811-pat-metheny-orchestrion-2496194316.html"
+ },
+ {
+  "n": 129,
+  "key": "bnd-pnt",
+  "title": "Phoenix New Times: Captured! By Robots",
+  "url": "https://www.phoenixnewtimes.com/?p=40487122"
+ },
+ {
+  "n": 130,
+  "key": "bnd-synth",
+  "title": "Synthtopia: Captured By Robots",
+  "url": "https://www.synthtopia.com/content/2004/02/19/captured-by-robots/"
+ },
+ {
+  "n": 131,
+  "key": "bnd-tmt",
+  "title": "Tiny Mix Tapes: Captured! By Robots",
+  "url": "https://tinymixtapes.com/node/80102%3Fver%3Damp"
+ },
+ {
+  "n": 132,
+  "key": "bnd-wikitrons",
+  "title": "Wikipedia: The Trons",
+  "url": "https://en.wikipedia.org/wiki/The_Trons"
+ },
+ {
+  "n": 133,
+  "key": "bnd-rnz",
+  "title": "RNZ: Robot music",
+  "url": "https://www.rnz.co.nz/collections/robots/robot-music"
+ },
+ {
+  "n": 134,
+  "key": "bnd-stranger",
+  "title": "The Stranger: Your Robot Band Sucks",
+  "url": "https://www.thestranger.com/music/your-robot-band-sucks-captured-by-robots-jbot-reviews-three-robotic-bands-20698305/"
+ },
+ {
+  "n": 135,
+  "key": "bnd-gac",
+  "title": "Google Arts & Culture: The Legend of Kraftwerk",
+  "url": "https://artsandculture.google.com/story/zwWBiYOKY30-Ug"
+ },
+ {
+  "n": 136,
+  "key": "bnd-rock",
+  "title": "Rock & Roll Hall of Fame: Kraftwerk induction essay, 2021 (PDF)",
+  "url": "https://rockhall.com/wp-content/uploads/2024/03/Kraftwerk_26746_RNRHF_2021_Highres-11.pdf"
+ },
+ {
+  "n": 137,
+  "key": "bnd-ina",
+  "title": "INA: Kraftwerk, October 4, 1991",
+  "url": "https://fresques.ina.fr/europe-des-cultures-en/fiche-media/Europe00188/kraftwerk.html"
+ },
+ {
+  "n": 138,
+  "key": "bnd-wikirob",
+  "title": "Wikipedia: The Robots",
+  "url": "https://en.wikipedia.org/wiki/The_Robots"
+ },
+ {
+  "n": 139,
+  "key": "bnd-ns",
+  "title": "New Statesman: Kraftwerk at the Albert Hall",
+  "url": "https://newstatesman.com/?p=51934"
+ },
+ {
+  "n": 140,
+  "key": "wks-mori",
+  "title": "IEEE Spectrum: Masahiro Mori, The Uncanny Valley, translated by Karl F. MacDorman and Norri Kageki",
+  "url": "https://spectrum.ieee.org/the-uncanny-valley"
+ },
+ {
+  "n": 141,
+  "key": "wks-kageki",
+  "title": "IEEE Spectrum: An Uncanny Mind, Norri Kageki interviews Masahiro Mori",
+  "url": "https://spectrum.ieee.org/automaton/robotics/humanoids/an-uncanny-mind-masahiro-mori-on-the-uncanny-valley"
+ },
+ {
+  "n": 142,
+  "key": "wks-apjjf",
+  "title": "The Asia-Pacific Journal: No Place for Robots: Reassessing the Bukimi no Tani",
+  "url": "https://apjjf.org/?p=6766"
+ },
+ {
+  "n": 143,
+  "key": "wks-livescience",
+  "title": "Live Science: Robotics' Uncanny Valley Gets New Translation",
+  "url": "https://www.livescience.com/20909-robotics-uncanny-valley-translation.html"
+ },
+ {
+  "n": 144,
+  "key": "wks-nbc",
+  "title": "NBC News: Robotics' Uncanny Valley Gets New Translation",
+  "url": "https://www.nbcnews.com/news/amp/wbna47783516"
+ },
+ {
+  "n": 145,
+  "key": "wks-designnews",
+  "title": "Design News: Humanoid Robots Put Best Faces Forward, January 2007",
+  "url": "https://www.designnews.com/robotics/humanoid-robots-put-best-faces-forward"
+ },
+ {
+  "n": 146,
+  "key": "wks-csm",
+  "title": "The Christian Science Monitor: Action Figures That Really Act, July 1998",
+  "url": "https://csmonitor.com/1998/0714/071498.home.home.2.html"
+ },
+ {
+  "n": 147,
+  "key": "wks-tf",
+  "title": "Taylor & Francis: chapter abstract on creature molds",
+  "url": "https://www.taylorfrancis.com/books/9780080927435/chapters/10.4324/9780080927435-10"
+ },
+ {
+  "n": 148,
+  "key": "wks-swfoam",
+  "title": "Stan Winston School forum: Foam Latex VS Silicone Skin",
+  "url": "https://forums.stanwinstonschool.com/discussion/comment/21185/"
+ },
+ {
+  "n": 149,
+  "key": "wks-earthsky",
+  "title": "EarthSky: David Hanson creates robots with human faces",
+  "url": "https://earthsky.org/human-world/david-hanson-creates-robots-with-human-faces/"
+ },
+ {
+  "n": 150,
+  "key": "wks-awn",
+  "title": "Animation World Network: Model Makers, Part 2: Mold Making",
+  "url": "https://www.awn.com/animationworld/model-makers-professionals-part-2-mold-making-hard-and-soft-molds"
+ },
+ {
+  "n": 151,
+  "key": "wks-alplm",
+  "title": "Abraham Lincoln Presidential Library and Museum: Technical Guide, Human Figures",
+  "url": "https://presidentlincoln.illinois.gov/exhibits/museum/plaza-where-your-journey-begins/technical-guide-human-figures/"
+ },
+ {
+  "n": 152,
+  "key": "wks-swfur",
+  "title": "Stan Winston School forum: fur and mold advice",
+  "url": "https://forums.stanwinstonschool.com/discussion/comment/13661/"
+ },
+ {
+  "n": 153,
+  "key": "wks-sophia",
+  "title": "arXiv: Sophia-in-Audition: Virtual Production with a Robot Performer",
+  "url": "https://arxiv.org/pdf/2402.06978"
+ },
+ {
+  "n": 154,
+  "key": "mov-nbcjaws",
+  "title": "NBC Insider: How They Made the Shark in Jaws",
+  "url": "https://www.nbc.com/nbc-insider/how-they-made-the-shark-in-jaws-explained"
+ },
+ {
+  "n": 155,
+  "key": "mov-timejaws",
+  "title": "Time: Summer of the Shark (1975)",
+  "url": "https://content.time.com/time/subscriber/article/0,33009,913189-6,00.html"
+ },
+ {
+  "n": 156,
+  "key": "mov-nprjaws",
+  "title": "WHYY/NPR: 'Jaws' shark gets his bite back: A love story",
+  "url": "https://whyy.org/npr_story_post/jaws-shark-gets-his-bite-back-a-love-story/"
+ },
+ {
+  "n": 157,
+  "key": "mov-gizjaws",
+  "title": "Gizmodo: Remembering Bruce, the mechanical shark from Jaws",
+  "url": "https://gizmodo.com/remembering-bruce-the-mechanical-shark-from-jaws-5332380"
+ },
+ {
+  "n": 158,
+  "key": "mov-newstatesman",
+  "title": "New Statesman: How Jurassic Park invented CGI blockbuster cinema",
+  "url": "https://www.newstatesman.com/culture/film/2023/06/jurassic-park-invented-cgi-blockbuster-cinema"
+ },
+ {
+  "n": 159,
+  "key": "mov-academy",
+  "title": "Academy Museum of Motion Pictures: Bruce, sole surviving full-scale model",
+  "url": "https://www.academymuseum.org/en/collection/bruce-the-shark-jaws"
+ },
+ {
+  "n": 160,
+  "key": "mov-3dvfjaws",
+  "title": "3DVF: Jaws' lost shark sat in a California junkyard for decades",
+  "url": "https://3dvf.com/en/jaws-lost-shark-sat-in-a-california-junkyard-for-decades-then-got-restored/"
+ },
+ {
+  "n": 161,
+  "key": "mov-kpbs",
+  "title": "KPBS/NPR: 'Jaws' Shark Gets His Bite Back",
+  "url": "https://www.kpbs.org/news/2019/08/09/jaws-shark-gets-his-bite-back-a-love-story"
+ },
+ {
+  "n": 162,
+  "key": "mov-nprlead",
+  "title": "NPR: 'Jaws' Shark Gets His Bite Back",
+  "url": "https://www.npr.org/2019/08/09/745651910/jaws-shark-gets-his-bite-back-a-love-story"
+ },
+ {
+  "n": 163,
+  "key": "mov-kqed",
+  "title": "KQED/NPR: 'Jaws' Shark Gets His Bite Back",
+  "url": "https://kqed.org/arts/13863681/jaws-shark-gets-his-bite-back-a-love-story"
+ },
+ {
+  "n": 164,
+  "key": "mov-academyw",
+  "title": "Academy Museum of Motion Pictures: Bruce, materials and weight",
+  "url": "https://www.academymuseum.org/collection/bruce-the-shark-jaws"
+ },
+ {
+  "n": 165,
+  "key": "mov-washtimes",
+  "title": "The Washington Times: E.T. animatronic model auctioned for $2.56 million",
+  "url": "https://m.washingtontimes.com/news/2022/dec/21/et-animatronic-model-auctioned-256-million-concept/"
+ },
+ {
+  "n": 166,
+  "key": "mov-upi",
+  "title": "UPI: E.T. model sold at Julien's Auctions",
+  "url": "https://www.upi.com/Entertainment_News/2022/12/20/et-extra-terrestrial-model-auction-juliens/6181671586867/"
+ },
+ {
+  "n": 167,
+  "key": "mov-people",
+  "title": "Yahoo News UK: E.T. model from 1982 Spielberg classic sells at auction",
+  "url": "https://uk.news.yahoo.com/e-t-extra-terrestrial-model-003532616.html"
+ },
+ {
+  "n": 168,
+  "key": "mov-nofs",
+  "title": "Nightmare on Film Street: Making a Monster, the recipe for Gremlins",
+  "url": "https://nofspodcast.com/making-a-monster-sugar-spice-and-manhattan-loft-mice-concoct-the-recipe-for-gremlins"
+ },
+ {
+  "n": 169,
+  "key": "mov-afi",
+  "title": "AFI Catalog: Gremlins (1984)",
+  "url": "https://catalog.afi.com/Film/68263-GREMLINS?cxt=filmography"
+ },
+ {
+  "n": 170,
+  "key": "mov-timegrem",
+  "title": "Time: Gremlins cover story, page 4 (1984)",
+  "url": "https://content.time.com/time/subscriber/article/0,33009,951161-4,00.html"
+ },
+ {
+  "n": 171,
+  "key": "mov-screenrant",
+  "title": "Screen Rant: Behind the scenes of the Gremlins movies",
+  "url": "https://screenrant.com/gremlin-movies-details-facts-behind-scenes-making/?v=6&n=f"
+ },
+ {
+  "n": 172,
+  "key": "mov-dread",
+  "title": "Dread Central: Joe Dante explains why everybody hated Gizmo on set",
+  "url": "https://www.dreadcentral.com/news/601993/gremlins-joe-dante-gizmo-puppet/"
+ },
+ {
+  "n": 173,
+  "key": "mov-cinemablend",
+  "title": "CinemaBlend: Why Gremlins didn't use monkeys",
+  "url": "https://cinemablend.com/new/Why-Gremlins-Didn-t-Use-Monkeys-Create-Special-Effects-72178.html"
+ },
+ {
+  "n": 174,
+  "key": "mov-techradar",
+  "title": "TechRadar: How engineers built Jurassic Park's 40-foot, 9,000lbs T-Rex",
+  "url": "https://www.techradar.com/news/world-of-tech/cgi-pah-watch-how-engineers-built-jurassic-park-s-40-foot-9-000lbs-t-rex-1143024"
+ },
+ {
+  "n": 175,
+  "key": "mov-rexy",
+  "title": "Wikipedia: Rexy",
+  "url": "https://en.wikipedia.org/wiki/Rexy"
+ },
+ {
+  "n": 176,
+  "key": "mov-jpedia",
+  "title": "Jurassic-Pedia: Tyrannosaurus rex animatronics",
+  "url": "https://www.jurassic-pedia.com/tyrannosaurus-rex-animatronics-jp/"
+ },
+ {
+  "n": 177,
+  "key": "mov-slash",
+  "title": "SlashFilm: Jurassic Park's T-Rex wasn't waterproof",
+  "url": "https://www.slashfilm.com/1308192/jurassic-parks-t-rex-one-flaw-it-wasnt-waterproof"
+ },
+ {
+  "n": 178,
+  "key": "mov-3dvfrex",
+  "title": "3DVF: The T-Rex kept coming alive on its own",
+  "url": "https://3dvf.com/en/the-t-rex-kept-coming-alive-on-its-own-at-night-and-the-jurassic-park-crew-was-terrified/"
+ },
+ {
+  "n": 179,
+  "key": "mov-hsw",
+  "title": "HowStuffWorks: How Animatronics Works",
+  "url": "https://entertainment.howstuffworks.com/animatronic.htm"
+ },
+ {
+  "n": 180,
+  "key": "mov-ilm",
+  "title": "Industrial Light & Magic: Breathing Life into the Dinosaurs of Jurassic Park",
+  "url": "https://www.ilm.com/?p=12537"
+ },
+ {
+  "n": 181,
+  "key": "mov-bi",
+  "title": "Business Insider: How 4 Minutes of CGI Dinosaurs Took a Year to Make",
+  "url": "https://www.businessinsider.in/how-4-minutes-of-cgi-dinosaurs-in-jurassic-park-took-a-year-to-make/articleshow/45289113.cms"
+ },
+ {
+  "n": 182,
+  "key": "mov-nofilm",
+  "title": "No Film School: The Story Behind Jurassic Park's Dinosaurs",
+  "url": "https://nofilmschool.com/story-behind-jurassic-park-dinosaurs"
+ },
+ {
+  "n": 183,
+  "key": "mov-mfjp",
+  "title": "Mental Floss: 20 things about Jurassic Park",
+  "url": "https://www.mentalfloss.com/article/49904/20-things-you-might-not-have-known-about-jurassic-park"
+ },
+ {
+  "n": 184,
+  "key": "mov-cartoonbrew",
+  "title": "Cartoon Brew: How the Jurassic Park dinosaurs switched to CGI",
+  "url": "https://www.cartoonbrew.com/cgi/how-the-jurassic-park-dinosaurs-switched-from-stop-motion-to-cgi-100955.html"
+ },
+ {
+  "n": 185,
+  "key": "mov-avclub",
+  "title": "The A.V. Club: How Jurassic Park changed the special effects game",
+  "url": "https://www.avclub.com/here-s-how-jurassic-park-changed-the-special-effects-ga-1798269391"
+ },
+ {
+  "n": 186,
+  "key": "mov-geek",
+  "title": "Den of Geek: Jurassic Park, still the best use of CGI in a movie",
+  "url": "https://www.denofgeek.com/movies/jurassic-park-still-the-best-use-of-cgi-in-a-movie-steven-spielberg/"
+ },
+ {
+  "n": 187,
+  "key": "mov-ilmdid",
+  "title": "Industrial Light & Magic: Creating the dinosaurs of Jurassic Park (2015)",
+  "url": "https://www.ilm.com/creating-dinosaurs-jurassic-park"
+ },
+ {
+  "n": 188,
+  "key": "mov-gwr",
+  "title": "Guinness World Records: Largest animatronic created for a film",
+  "url": "https://www.guinnessworldrecords.com/world-records/693107-largest-animatronic-created-for-a-film"
+ },
+ {
+  "n": 189,
+  "key": "mov-mfbabe",
+  "title": "Mental Floss: 15 fun facts about Babe",
+  "url": "https://www.mentalfloss.com/entertainment/movies/15-fun-facts-about-babe"
+ },
+ {
+  "n": 190,
+  "key": "mov-humane",
+  "title": "American Humane: Babe (1995) production report",
+  "url": "https://www.americanhumane.org/production/babe/"
+ },
+ {
+  "n": 191,
+  "key": "mov-timebabe",
+  "title": "Time: Babe, with an oink-oink here",
+  "url": "https://time.com/archive/6727791/cinema-babe-with-an-oink-oink-here"
+ },
+ {
+  "n": 192,
+  "key": "mov-yahoobabe",
+  "title": "Yahoo Movies UK: Babe at 25",
+  "url": "https://money.yahoo.com/babe-25-oscarwinning-classic-sfx-060713726.html"
+ },
+ {
+  "n": 193,
+  "key": "mov-siggraph",
+  "title": "ACM SIGGRAPH History: Babe, The Making of (1996)",
+  "url": "https://history.siggraph.org/?p=82210"
+ },
+ {
+  "n": 194,
+  "key": "mov-scanlan",
+  "title": "befores & afters: Neal Scanlan explains how Babe was puppeteered",
+  "url": "https://beforesandafters.com/2020/08/07/neal-scanlan-explains-how-babe-the-pig-was-puppeteered/"
+ },
+ {
+  "n": 195,
+  "key": "mov-blooloopwwd",
+  "title": "Blooloop: Walking with Dinosaurs production notes",
+  "url": "https://blooloop.com/?p=53436"
+ },
+ {
+  "n": 196,
+  "key": "mov-ausgeo",
+  "title": "Australian Geographic: Behind the scenes, Walking with Dinosaurs",
+  "url": "https://www.australiangeographic.com.au/?p=14686"
+ },
+ {
+  "n": 197,
+  "key": "mov-wwdwiki",
+  "title": "Wikipedia: Walking with Dinosaurs - The Arena Spectacular",
+  "url": "https://wikipedia.com/wiki/Walking_With_Dinosaurs_The_Live_Experience"
+ },
+ {
+  "n": 198,
+  "key": "mov-voa",
+  "title": "Voice of America: Walking with Dinosaurs (2009)",
+  "url": "https://www.voanews.com/a/a-13-2009-10-14-voa18/414434.html"
+ },
+ {
+  "n": 199,
+  "key": "mov-powermotion",
+  "title": "Power & Motion: Walking with dinosaurs and hydraulics",
+  "url": "https://www.powermotiontech.com/the-hitch-post/article/21885477/walking-with-dinosaurs-and-hydraulics"
+ },
+ {
+  "n": 200,
+  "key": "mov-scifri",
+  "title": "Science Friday: How to Build a Dinosaur",
+  "url": "https://sciencefriday.com/?p=20904"
+ },
+ {
+  "n": 201,
+  "key": "mov-theworld",
+  "title": "The World: How to build a dinosaur",
+  "url": "https://theworld.org/stories/2014/11/20/how-build-dinosaur-3"
+ },
+ {
+  "n": 202,
+  "key": "mov-theatrecrafts",
+  "title": "Theatrecrafts: Walking with Dinosaurs, The Arena Spectacular",
+  "url": "https://theatrecrafts.com/pages/?p=3333"
+ },
+ {
+  "n": 203,
+  "key": "mov-ieee",
+  "title": "IEEE Spectrum: High-Tech Dinosaurs, Coming to an Arena Near You",
+  "url": "https://spectrum.ieee.org/amp/hightech-dinosaurs-coming-to-an-arena-near-you-2650250914"
+ },
+ {
+  "n": 204,
+  "key": "mov-nzherald",
+  "title": "The New Zealand Herald: Beast wars, Walking with Dinosaurs",
+  "url": "https://nzherald.co.nz/entertainment/beast-wars-walking-with-dinosaurs/VWONSU5CFEXNJBHD4JKQUQB5WE"
+ },
+ {
+  "n": 205,
+  "key": "mov-nprwwd",
+  "title": "NPR: Modern prehistoric spectacle, dinosaurs on stage (2007)",
+  "url": "https://www.npr.org/2007/09/27/14778869/modern-prehistoric-spectacle-dinosaurs-on-stage"
+ },
+ {
+  "n": 206,
+  "key": "mov-nprkong",
+  "title": "NPR: 'King Kong' on Broadway (2018)",
+  "url": "https://www.npr.org/transcripts/664740053"
+ },
+ {
+  "n": 207,
+  "key": "mov-bww",
+  "title": "BroadwayWorld: A recent history of puppets on stage",
+  "url": "https://www.broadwayworld.com/article/From-THE-LION-KING-to-LIFE-OF-PI-A-Recent-History-of-Puppets-on-Stage-20230331"
+ },
+ {
+  "n": 208,
+  "key": "mov-nwpb",
+  "title": "NWPB/NPR: 'King Kong' is the 2,400-pound gorilla in the room",
+  "url": "https://www.nwpb.org/?p=35088"
+ },
+ {
+  "n": 209,
+  "key": "mov-thr",
+  "title": "The Hollywood Reporter: King Kong theater review",
+  "url": "https://www.hollywoodreporter.com/review/king-kong-theater-1159078"
+ },
+ {
+  "n": 210,
+  "key": "mov-playbill",
+  "title": "Playbill: Behind the puppetry of Broadway's King Kong",
+  "url": "https://playbill.com/article/behind-the-unparalleled-puppetry-of-broadways-king-kong"
+ },
+ {
+  "n": 211,
+  "key": "mov-plsn",
+  "title": "PLSN: King Kong on Broadway",
+  "url": "https://plsn.com/?p=299637"
+ },
+ {
+  "n": 212,
+  "key": "mov-wral",
+  "title": "WRAL: King Kong is coming to Broadway",
+  "url": "https://www.wral.com/archive/17836297/"
+ },
+ {
+  "n": 213,
+  "key": "mov-vfx",
+  "title": "VFX Voice: King Kong on Broadway",
+  "url": "https://vfxvoice.com/?p=7329240"
+ },
+ {
+  "n": 214,
+  "key": "mov-dinawiki",
+  "title": "Wikipedia: Dinamation",
+  "url": "https://en.wikipedia.org/wiki/Dinamation"
+ },
+ {
+  "n": 215,
+  "key": "mov-csm",
+  "title": "The Christian Science Monitor: Dynamic Dinosaurs on Display (1990)",
+  "url": "https://csmonitor.com/1990/0919/ddino.html"
+ },
+ {
+  "n": 216,
+  "key": "mov-boardwalk",
+  "title": "Santa Cruz Beach Boardwalk: A haven for dinosaurs",
+  "url": "https://blog.beachboardwalk.com/?p=17653"
+ },
+ {
+  "n": 217,
+  "key": "mov-sciam",
+  "title": "Scientific American: Cashcowosaurus",
+  "url": "https://www.scientificamerican.com/article/cashcowosaurus/"
+ },
+ {
+  "n": 218,
+  "key": "mov-natgeo",
+  "title": "National Geographic: Walking with Dinosaurs live",
+  "url": "https://www.nationalgeographic.com/science/article/walking-with-dinosaurs-live"
+ },
+ {
+  "n": 219,
+  "key": "mov-neb",
+  "title": "Nebraska Newspapers: 31 August 1989, page 9",
+  "url": "https://nebnewspapers.unl.edu/lccn/sn96080312/1989-08-31/ed-1/seq-9.pdf"
+ },
+ {
+  "n": 220,
+  "key": "mov-kokoro",
+  "title": "Kokoro: Animatronics in permanent exhibitions and tours",
+  "url": "https://www.kokoro-dreams.co.jp/english/?p=307"
+ },
+ {
+  "n": 221,
+  "key": "mov-attractions",
+  "title": "Attractions Management: Bringing dinosaurs to life (2009)",
+  "url": "https://www.attractionsmanagement.com/attractions-news/Bringing-dinosaurs-to-life/137623"
+ },
+ {
+  "n": 222,
+  "key": "mov-kokoronews",
+  "title": "Kokoro: Kokoro News 62 (PDF)",
+  "url": "https://www.kokoro-dreams.co.jp/english/wp-content/uploads/2017/12/KN62_english.pdf"
+ },
+ {
+  "n": 223,
+  "key": "mov-pacsci",
+  "title": "Pacific Science Center: Remembering PacSci's beloved dinosaurs",
+  "url": "https://pacificsciencecenter.org/blog/dinosaur-history/"
+ },
+ {
+  "n": 224,
+  "key": "mov-kongwiki",
+  "title": "Wikipedia: King Kong Encounter",
+  "url": "https://en.wikipedia.org/wiki/King_Kong_Encounter"
+ },
+ {
+  "n": 225,
+  "key": "mov-syfykong",
+  "title": "SYFY Wire: The history behind the King Kong rides",
+  "url": "https://www.syfy.com/index%2Ephp/syfy-wire/the-history-behind-the-universal-studios-king-kong-rides"
+ },
+ {
+  "n": 226,
+  "key": "mov-allears",
+  "title": "AllEars: The wild history of King Kong at Universal Orlando",
+  "url": "https://allears.net/?p=284629"
+ },
+ {
+  "n": 227,
+  "key": "mov-studiotour",
+  "title": "TheStudioTour.com: King Kong",
+  "url": "https://www.thestudiotour.com/wp/studios/universal-studios-hollywood/theme-park/attractions/the-studio-tour/past-studio-tour/king-kong/"
+ },
+ {
+  "n": 228,
+  "key": "mov-parklore",
+  "title": "Park Lore: Kongfrontation",
+  "url": "https://parklore.com/main/kongfrontation/2/"
+ },
+ {
+  "n": 229,
+  "key": "mov-allears2",
+  "title": "AllEars: What happened to Kongfrontation?",
+  "url": "https://allears.net/?p=609368"
+ },
+ {
+  "n": 230,
+  "key": "mov-kfwiki",
+  "title": "Wikipedia: Kongfrontation",
+  "url": "https://en.wikipedia.org/wiki/Kongfrontation"
+ },
+ {
+  "n": 231,
+  "key": "mov-elepress",
+  "title": "Les Machines de l'ile: Press pack 2019",
+  "url": "https://www.lesmachines-nantes.fr/presse-2/dp-machines_2019_gb_bd-2"
+ },
+ {
+  "n": 232,
+  "key": "mov-echo",
+  "title": "L'Echo du Mardi: Le Grand Elephant (2025)",
+  "url": "https://www.echodumardi.com/culture-loisirs/le-grand-elephant-vigie-des-univers-mecaniques-de-nantes/?print=pdf"
+ },
+ {
+  "n": 233,
+  "key": "mov-elehybrid",
+  "title": "Les Machines de l'ile: The Grand Elephant",
+  "url": "https://lesmachines-nantes.fr/en/discover/the-grand-elephant"
+ },
+ {
+  "n": 234,
+  "key": "mov-sncf",
+  "title": "SNCF Connect: Les Machines de l'ile",
+  "url": "https://www.sncf-connect.com/fr-be/article/les-machines-de-lile-67549"
+ },
+ {
+  "n": 235,
+  "key": "mov-elproject",
+  "title": "Les Machines de l'ile: The artistic project",
+  "url": "https://www.lesmachines-nantes.fr/en/the-project/the-artistic-project/"
+ },
+ {
+  "n": 236,
+  "key": "mov-francefr",
+  "title": "France.fr: The Machines de l'ile in Nantes",
+  "url": "https://www.france.fr/en/article/machines-ile-nantes/"
+ },
+ {
+  "n": 237,
+  "key": "now-calgary",
+  "title": "Calgary Herald: Prehistoric by the Numbers (March 28, 2015)",
+  "url": "https://www.pressreader.com/canada/calgary-herald/20150328/281676843410856"
+ },
+ {
+  "n": 238,
+  "key": "now-ghfaq",
+  "title": "Garner Holt Productions: Frequently Asked Questions",
+  "url": "https://garnerholt.com/ghp-inc/about-us/faq.aspx"
+ },
+ {
+  "n": 239,
+  "key": "now-gizolaf",
+  "title": "Gizmodo: Disney's Robot Olaf Dying Is the Funniest Thing to Happen in 2026",
+  "url": "https://gizmodo.com/disneys-robot-olaf-dying-is-the-funniest-thing-to-happen-in-2026-2000740946"
+ },
+ {
+  "n": 240,
+  "key": "now-allears-olaf",
+  "title": "AllEars: Olaf and Rapunzel animatronic trouble (2026)",
+  "url": "https://allears.net/?p=864099"
+ },
+ {
+  "n": 241,
+  "key": "now-lincoln",
+  "title": "Inside the Magic: Disney's Lincoln Animatronic Used to Smash His Chair and Throw Fits",
+  "url": "https://insidethemagic.net/2021/08/disney-lincoln-animatronic-smashes-chair-kc1/"
+ },
+ {
+  "n": 242,
+  "key": "now-wikilincoln",
+  "title": "Wikipedia: Great Moments with Mr. Lincoln",
+  "url": "https://en.wikipedia.org/wiki/Great_Moments_with_Mr._Lincoln"
+ },
+ {
+  "n": 243,
+  "key": "now-d23",
+  "title": "D23, Walt Disney Archives: Walt Disney at the World's Fair, by Taylor Larsen",
+  "url": "https://d23.com/?p=144610"
+ },
+ {
+  "n": 244,
+  "key": "now-mickeyblog",
+  "title": "MickeyBlog: Behind the Attraction, Hall of Presidents",
+  "url": "https://mickeyblog.com/?p=179042"
+ },
+ {
+  "n": 245,
+  "key": "now-itm-yeti",
+  "title": "Inside the Magic: Disney World Preparing To Shut Down Expedition Everest After 20 Years",
+  "url": "https://insidethemagic.net/?p=848325"
+ },
+ {
+  "n": 246,
+  "key": "now-mickeyvisit",
+  "title": "Mickey Visit: Joe Rohde Gives Update on Expedition Everest Yeti Fix (October 7, 2026)",
+  "url": "https://mickeyvisit.com/joe-rohde-expedition-everest-yeti-october-7-2026/"
+ },
+ {
+  "n": 247,
+  "key": "now-wdwm-reed",
+  "title": "WDWMAGIC: Expedition Everest Yeti's original animator speaks out (August 16, 2026)",
+  "url": "https://www.wdwmagic.com/attractions/expedition-everest/news/16aug2026-expedition-everest-yeti-s-original-animator-speaks-out-reveals-b-mode-was-his-idea.htm"
+ },
+ {
+  "n": 248,
+  "key": "now-wdwm-aug",
+  "title": "WDWMAGIC: Expedition Everest Yeti Getting Fixed After Nearly 20 Years (August 15, 2026)",
+  "url": "https://www.wdwmagic.com/attractions/expedition-everest/news/16aug2026-expedition-everest-yeti-getting-fixed-after-nearly-20-years-disney-confirms.htm"
+ },
+ {
+  "n": 249,
+  "key": "now-allears-yeti",
+  "title": "AllEars: Disney's Yeti announcement and the ride's structural design",
+  "url": "https://allears.net/?p=906595"
+ },
+ {
+  "n": 250,
+  "key": "now-blogm-oct",
+  "title": "BlogMickey: Rohde says Disney will completely replace the current yeti (October 2026)",
+  "url": "https://blogmickey.com/2026/10/rohde-disney-will-completely-replace-the-current-yeti-not-fix-it/"
+ },
+ {
+  "n": 251,
+  "key": "now-dtb",
+  "title": "Disney Tourist Blog: Disney World Will Replace Disco Yeti, Not Repair Animatronic",
+  "url": "https://www.disneytouristblog.com/disney-world-will-replace-disco-yeti-not-repair-animatronic-per-legend-joe-rohde/"
+ },
+ {
+  "n": 252,
+  "key": "now-wdwm-oct",
+  "title": "WDWMAGIC: Expedition Everest Yeti Being Replaced, Not Fixed, Joe Rohde Suggests (October 7, 2026)",
+  "url": "https://www.wdwmagic.com/attractions/expedition-everest/news/07oct2026-expedition-everest-yeti-being-replaced-not-fixed-joe-rohde-suggests.htm"
+ },
+ {
+  "n": 253,
+  "key": "now-blogmickey",
+  "title": "BlogMickey: Disney Officially Confirms Yeti Fix at Expedition Everest (August 2026)",
+  "url": "https://blogmickey.com/2026/08/breaking-disney-announces-yeti-is-being-fixed/"
+ },
+ {
+  "n": 254,
+  "key": "now-yahoo-dragon",
+  "title": "Yahoo News: Disneyland dragon catches fire, six workers treated for smoke inhalation",
+  "url": "https://news.yahoo.com/disneyland-dragon-catches-fire-during-162941388.html"
+ },
+ {
+  "n": 255,
+  "key": "now-people-dragon",
+  "title": "Yahoo News UK: Disneyland's Maleficent Dragon Dramatically Bursts into Flames During Show",
+  "url": "https://uk.news.yahoo.com/disneylands-maleficent-dragon-dramatically-bursts-154905224.html"
+ },
+ {
+  "n": 256,
+  "key": "now-gizdragon",
+  "title": "Gizmodo Australia: Maleficent dragon fire at Disneyland",
+  "url": "https://gizmodo.com.au/?p=1876722"
+ },
+ {
+  "n": 257,
+  "key": "now-wdwnt-dragon",
+  "title": "WDWNT: Disneyland States Cause of Maleficent Dragon Fire is Under Investigation",
+  "url": "https://wdwnt.com/2023/04/update-disneyland-states-cause-of-maleficent-dragon-fire-is-under-investigation-fire-effects-suspended/"
+ },
+ {
+  "n": 258,
+  "key": "now-global",
+  "title": "Global News: Huge animatronic dragon erupts in flames during Disneyland show",
+  "url": "https://globalnews.ca/news/9646169/dragon-fire-disneyland-maleficent-video"
+ },
+ {
+  "n": 259,
+  "key": "now-kotaku",
+  "title": "Yahoo News Malaysia: Disney Kills An Iconic Dragon After Fire, Show Delayed Until 2024",
+  "url": "https://malaysia.news.yahoo.com/disney-kills-iconic-dragon-fire-171500444.html"
+ },
+ {
+  "n": 260,
+  "key": "now-robotreport",
+  "title": "The Robot Report: Watch Disneyland's Spider-Man robot crash into building",
+  "url": "https://www.therobotreport.com/watch-disneylands-spider-man-robot-crash-into-building/"
+ },
+ {
+  "n": 261,
+  "key": "now-cinemablend",
+  "title": "CinemaBlend: Spider-Man Crashes Into Building At Avengers Campus",
+  "url": "https://cinemablend.com/theme-parks/hear-gasps-from-the-crowd-as-spider-man-crashes-into-building-at-disneyland-resorts-avengers-campus"
+ },
+ {
+  "n": 262,
+  "key": "now-wdwnt-crash",
+  "title": "WDWNT: Stuntronics coverage",
+  "url": "https://wdwnt.com/tag/stuntronics/"
+ },
+ {
+  "n": 263,
+  "key": "now-wsb",
+  "title": "WSB-TV: Spider-Man robot crashes into building during stunt show",
+  "url": "https://www.wsbtv.com/news/trending/must-see-spider-man-robot-crashes-into-building-during-disneys-california-adventure-stunt-show/7QLJ2CAJGNGGRAK2YWK6L2XRFY/"
+ },
+ {
+  "n": 264,
+  "key": "now-variety",
+  "title": "Variety Australia: Video of Frozen Olaf Robot Collapsing at Disneyland Paris Goes Viral",
+  "url": "https://au.variety.com/2026/digital/news/olaf-robot-malfunction-collapse-disneyland-paris-34833/"
+ },
+ {
+  "n": 265,
+  "key": "now-itm-walt",
+  "title": "Inside the Magic: Disney's New Walt Animatronic Just Broke Down (June 2026)",
+  "url": "https://insidethemagic.net/2026/06/breakdowns-at-disneylands-walt-disney-animatronic-expose-an-issue-with-bringing-it-to-the-carousel-of-progress-at-magic-kingdom-rl1/"
+ },
+ {
+  "n": 266,
+  "key": "now-futurism",
+  "title": "Futurism: Disney's robot Olaf wipes out",
+  "url": "https://futurism.com/robots-and-machines/disney-olaf-robot-wipe-out"
+ },
+ {
+  "n": 267,
+  "key": "now-aololaf",
+  "title": "AOL: Disney's AI Olaf Animatronic on Disneyland Paris Debut",
+  "url": "https://www.aol.com/articles/disney-ai-olaf-animatronic-just-111223218.html"
+ },
+ {
+  "n": 268,
+  "key": "now-universal",
+  "title": "Universal Orlando: Animatronics Systems Technician job posting",
+  "url": "https://careers.pageuppeople.com/851/ci/en-us/job/617893/animatronics-systems-technician"
+ },
+ {
+  "n": 269,
+  "key": "now-univ3",
+  "title": "Recruiter.com: Animatronics Systems Technician, Universal Orlando",
+  "url": "https://jobs.recruiter.com/jobs/7258974606-animatronics-systems-technician"
+ },
+ {
+  "n": 270,
+  "key": "now-techradar-night",
+  "title": "TechRadar: The tech keeping Magic Kingdom's rides running night after night",
+  "url": "https://www.techradar.com/au/streaming/entertainment/exclusive-the-tech-keeping-disney-magic-kingdoms-most-iconic-rides-running-night-after-night"
+ },
+ {
+  "n": 271,
+  "key": "now-screenrant",
+  "title": "Screen Rant: How Avengers Campus's Spider-Man swings",
+  "url": "https://screenrant.com/disneyland-avengers-campus-spiderman-web-swinging-how-explained/"
+ },
+ {
+  "n": 272,
+  "key": "now-dfb-patent",
+  "title": "Disney Food Blog: The Secrets Behind How Disney Makes Robo-Spider-Man Fly (patent)",
+  "url": "https://www.disneyfoodblog.com/2021/01/15/the-secrets-behind-how-disney-makes-robo-spider-man-fly-through-the-air/"
+ },
+ {
+  "n": 273,
+  "key": "bnd-pbs",
+  "title": "PBS NewsHour / The Conversation: The psychology behind why clowns creep us out",
+  "url": "https://www.pbs.org/newshour/health/column-psychology-behind-clowns-creep-us"
+ },
+ {
+  "n": 274,
+  "key": "bnd-whyy",
+  "title": "WHYY / The Conversation: The psychology behind why clowns creep us out",
+  "url": "https://whyy.org/articles/the-psychology-behind-why-clowns-creep-us-out/"
+ },
+ {
+  "n": 275,
+  "key": "bnd-natgeo",
+  "title": "National Geographic: The Real Reason Clowns Creep Us Out",
+  "url": "https://www.nationalgeographic.com/science/article/real-reason-clowns-creep-us-out"
+ },
+ {
+  "n": 276,
+  "key": "bnd-pmc",
+  "title": "Frontiers in Psychology: Fear of clowns: An investigation into the aetiology of coulrophobia",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9931735/"
+ },
+ {
+  "n": 277,
+  "key": "bnd-wikimask",
+  "title": "Wikipedia: Masklophobia",
+  "url": "https://en.wikipedia.org/wiki/Masklophobia"
+ },
+ {
+  "n": 278,
+  "key": "bnd-uconn",
+  "title": "UConn KIDS: Helping Children Overcome Halloween Fears",
+  "url": "https://kids.uconn.edu/?p=4393"
+ },
+ {
+  "n": 279,
+  "key": "bnd-live",
+  "title": "Live Science: Why Halloween Terrifies Some Kids",
+  "url": "https://www.livescience.com/5829-halloween-terrifies-kids.html"
+ },
+ {
+  "n": 280,
+  "key": "bnd-popsci",
+  "title": "Popular Science: Why do clowns creep us out?",
+  "url": "https://www.popsci.com/why-clowns-are-creepy/"
+ },
+ {
+  "n": 281,
+  "key": "bnd-kill",
+  "title": "Kill Screen: The many failures of the Five Nights At Freddy's creator",
+  "url": "https://www.killscreen.com/the-many-failures-of-the-five-nights-at-freddys-creator/"
+ },
+ {
+  "n": 282,
+  "key": "bnd-sjds",
+  "title": "San Juan Daily Star: From an empire of video games to a major movie",
+  "url": "https://www.sanjuandailystar.com/post/from-an-empire-of-video-games-to-a-major-movie"
+ },
+ {
+  "n": 283,
+  "key": "bnd-wikigame",
+  "title": "Wikipedia: Five Nights at Freddy's (video game)",
+  "url": "https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s_(video_game)"
+ },
+ {
+  "n": 284,
+  "key": "bnd-syfyext",
+  "title": "SYFY Wire: Freddy's Days Are Numbered: The Extinction of Restaurant Animatronics",
+  "url": "https://www.syfy.com/index%2Ephp/syfy-wire/freddys-days-are-numbered-the-extinction-of-restaurant-animatronics"
+ },
+ {
+  "n": 285,
+  "key": "bnd-popverse",
+  "title": "Popverse: Scott Cawthon almost made Foxy an animatronic beaver",
+  "url": "https://www.thepopverse.com/gaming-five-nights-at-freddys-foxy-scott-cawthon-foxy-chipper-sons-liber-co-beaver-creepy-animatronic"
+ },
+ {
+  "n": 286,
+  "key": "bnd-svg",
+  "title": "SVG: The Untold Truth Of Five Nights At Freddy's",
+  "url": "https://www.svg.com/133714/the-untold"
+ },
+ {
+  "n": 287,
+  "key": "bnd-nbc",
+  "title": "NBC Insider: Are the Terrifying Animatronics in the Five Nights at Freddy's Movie Real?",
+  "url": "https://nbc.com/nbc-insider/how-they-built-the-animatronics-in-five-nights-at-freddys-movie"
+ },
+ {
+  "n": 288,
+  "key": "bnd-yahoo",
+  "title": "Yahoo News Malaysia: Director says animatronic mascots moved by themselves during shoot",
+  "url": "https://malaysia.news.yahoo.com/five-nights-freddys-director-says-160000159.html"
+ },
+ {
+  "n": 289,
+  "key": "bnd-bd",
+  "title": "Bloody Disgusting: Box office records the Five Nights at Freddy's movie shattered",
+  "url": "https://bloody-disgusting.com/movie/3786283/heres-the-full-list-of-box-office-records-the-five-nights-at-freddys-movie-just-shattered/"
+ },
+ {
+  "n": 290,
+  "key": "bnd-aol2",
+  "title": "AOL: Five Nights at Freddy's 2 review",
+  "url": "https://www.aol.com/entertainment/five-nights-freddy-2-review-060018482.html"
+ },
+ {
+  "n": 291,
+  "key": "bnd-bd2",
+  "title": "Bloody Disgusting: Five Nights at Freddy's 2 levels up the first film's animatronics",
+  "url": "https://bloody-disgusting.com/movie/3909632/five-nights-at-freddys-2-levels-up-the-first-films-animatronics-director-emma-tammi-teases/"
+ },
+ {
+  "n": 292,
+  "key": "bnd-rt",
+  "title": "Rotten Tomatoes: The 15 Best Killer Robots from The Movies",
+  "url": "https://editorial.rottentomatoes.com/article/the-best-killer-robots/"
+ },
+ {
+  "n": 293,
+  "key": "bnd-coll",
+  "title": "Collider: How Westworld influenced Halloween and The Terminator",
+  "url": "https://collider.com/westworld-influenced-halloween-the-terminator/"
+ },
+ {
+  "n": 294,
+  "key": "bnd-dtm",
+  "title": "Digital Trends: Five movies like Five Nights at Freddy's",
+  "url": "https://digitaltrends.com/movies/five-movies-like-five-nights-at-freddys-you-should-watch"
+ },
+ {
+  "n": 295,
+  "key": "bnd-dt5",
+  "title": "Digital Trends: 5 movies like Five Nights at Freddy's (captions)",
+  "url": "https://digitaltrends.com/?p=3452355"
+ },
+ {
+  "n": 296,
+  "key": "bnd-bom",
+  "title": "Box Office Mojo: Willy's Wonderland",
+  "url": "https://www.boxofficemojo.com/title/tt8114980/"
+ },
+ {
+  "n": 297,
+  "key": "now-mic",
+  "title": "Made-in-China.com: Animatronic factories",
+  "url": "https://www.made-in-china.com/factory/animatronic.html"
+ },
+ {
+  "n": 298,
+  "key": "now-inpark35",
+  "title": "InPark Magazine: Garner Holt Productions celebrates thirty-five years (July 17, 2012)",
+  "url": "https://www.inparkmagazine.com/garner-holt-productions-celebrates-thirty-five-years-of-themed-attraction-innovation/amp/"
+ },
+ {
+  "n": 299,
+  "key": "now-atlas",
+  "title": "Atlas Obscura: Inside the Wonder Factory",
+  "url": "https://atlasobscura.com/experiences/special-access-inside-an-animatronics-factory"
+ },
+ {
+  "n": 300,
+  "key": "now-inparkv",
+  "title": "InPark Magazine: Versatility in motion",
+  "url": "https://www.inparkmagazine.com/versatility-in-motion/?amp"
+ },
+ {
+  "n": 301,
+  "key": "now-atlasmil",
+  "title": "Atlas Obscura: The Future of Animatronics, From Disney to the U.S. Military",
+  "url": "https://atlasobscura.com/articles/the-future-of-animatronics-from-disney-to-the-us-military"
+ },
+ {
+  "n": 302,
+  "key": "now-theatre",
+  "title": "Theatrecrafts: Animatronics",
+  "url": "https://theatrecrafts.com/pages/?p=155"
+ },
+ {
+  "n": 303,
+  "key": "now-ali1",
+  "title": "Alibaba: Custom animatronic Therizinosaurus listing",
+  "url": "https://alibaba.com/product-introduction/Factory-Price-Custom-Dinosaur-Replica-Animatronic_1600201625136.html"
+ },
+ {
+  "n": 304,
+  "key": "now-ali2",
+  "title": "Alibaba: Life Size Animatronic Robot Dinosaur listing",
+  "url": "https://www.alibaba.com/product-introduction/Life-Size-Animatronic-Robot-Dinosaur-Models_1600350130485.html"
+ },
+ {
+  "n": 305,
+  "key": "now-inverse",
+  "title": "Inverse: This Avatar figure is the most advanced animatronic ever",
+  "url": "https://www.inverse.com/article/31974-disney-s-na-vi-shaman-is-the-most-advanced-animatronic-ever"
+ },
+ {
+  "n": 306,
+  "key": "now-wdwm-shaman",
+  "title": "WDWMAGIC: Disney's most sophisticated animatronic is part of Na'vi River Journey (May 1, 2017)",
+  "url": "https://www.wdwmagic.com/attractions/navi-river-journey/news/01may2017-video---disneys-most-sophisticated-animatronic-is-part-of-navi-river-journey-in-pandora---the-world-of-avatar.htm"
+ },
+ {
+  "n": 307,
+  "key": "now-itm-shaman",
+  "title": "Inside the Magic: Disney reveals inner workings of the Na'vi Shaman (July 2017)",
+  "url": "https://insidethemagic.net/2017/07/video-disney-reveals-inner-workings-intricate-navi-shaman-animatronic-avatar-land-walt-disney-world/"
+ },
+ {
+  "n": 308,
+  "key": "now-tiger",
+  "title": "Tiger Brokers news: Secondhand animatronic dinosaur sale",
+  "url": "https://www.itiger.com/news/2577374947"
+ },
+ {
+  "n": 309,
+  "key": "now-upi",
+  "title": "UPI: Simulation dinosaurs are on display in Zigong, China",
+  "url": "https://www.upi.com/News_Photos/view/upi/b341104254fbfce8a3487a5583198602/Simulation-dinosaurs-are-on-display-in-Zigong-China/"
+ },
+ {
+  "n": 310,
+  "key": "now-chinadaily",
+  "title": "China Daily: Zigong's animatronic dinosaurs (April 30, 2019)",
+  "url": "https://global.chinadaily.com.cn/a/201904/30/WS5cc7a21ca3104842260b93e9.html"
+ },
+ {
+  "n": 311,
+  "key": "now-people25",
+  "title": "People's Daily Online: Lantern and animatronic dinosaur production thrives in SW China (June 10, 2025)",
+  "url": "https://en.people.cn/n3/2025/0610/c90000-20325525.html"
+ },
+ {
+  "n": 312,
+  "key": "now-chuangying",
+  "title": "IAAPA Marketplace: Zigong Chuangying Intelligent Technology",
+  "url": "https://iaapa.org/partners/marketplace/zigong-chuangying-intelligent-technology-co-ltd"
+ },
+ {
+  "n": 313,
+  "key": "now-shine",
+  "title": "Shanghai Daily: Roaring animatronic dinosaur industry",
+  "url": "https://archive.shine.cn/business/benchmark/Roaring-animatronic-dinosaur-industry/shdaily.shtml"
+ },
+ {
+  "n": 314,
+  "key": "now-wiki",
+  "title": "Wikipedia: Animatronic",
+  "url": "https://en.wikipedia.org/wiki/Animatronics"
+ },
+ {
+  "n": 315,
+  "key": "now-mvolaf",
+  "title": "AOL: Disney Wants to Change Their Theme Park Characters With New Technology",
+  "url": "https://www.aol.com/articles/disney-wants-change-iconic-theme-205001554.html"
+ },
+ {
+  "n": 316,
+  "key": "now-fast",
+  "title": "Fast Company: How Disney Imagineers are using AI and robotics",
+  "url": "https://www.fastcompany.com/91519970/disney-imagineers-ai-and-robotics-paris-park"
+ },
+ {
+  "n": 317,
+  "key": "now-dpb",
+  "title": "Disney Parks Blog: Walt Disney Imagineering Debuts Next-Generation Robotic Character, Olaf",
+  "url": "https://disneyparksblog.com/disney-experiences/robotic-olaf-marks-new-era-of-disney-innovation/?cid=482"
+ },
+ {
+  "n": 318,
+  "key": "now-ground",
+  "title": "Ground News: Walking, talking Olaf robot malfunctions at Disneyland Paris",
+  "url": "https://ground.news/article/walking-talking-olaf-robot-malfunctions-at-disneyland-paris_d81de0"
+ },
+ {
+  "n": 319,
+  "key": "now-tr-olaf",
+  "title": "TechRadar: Disney's new Olaf robot is so real, it'll give you chills",
+  "url": "https://www.techradar.com/streaming/entertainment/disneys-new-olaf-robot-is-so-real-itll-give-you-chills"
+ },
+ {
+  "n": 320,
+  "key": "now-tr-four",
+  "title": "TechRadar: Disney Imagineering built a walking Olaf robot (March 2026)",
+  "url": "https://www.techradar.com/streaming/entertainment/four-months-worth-of-work-disney-imagineering-built-a-walking-olaf-robot-and-imagines-an-entire-world-populated-with-characters-you-know-and-love"
+ },
+ {
+  "n": 321,
+  "key": "now-peopleolaf",
+  "title": "AOL, from People: A Free-Roaming Olaf Animatronic Is Coming to Disney Parks",
+  "url": "https://www.aol.com/articles/adorable-free-roaming-olaf-animatronic-201731959.html"
+ },
+ {
+  "n": 322,
+  "key": "now-tribune",
+  "title": "The Express Tribune: AI Olaf animatronic malfunctions during debut",
+  "url": "https://tribune.com.pk/story/2600274/summary_large_image"
+ },
+ {
+  "n": 323,
+  "key": "now-gigazine",
+  "title": "Gigazine: Disney's stunt robot that flies like Spider-Man (October 4, 2021)",
+  "url": "https://gigazine.net/gsc_news/en/20211004-disney-robotic-spider-man/"
+ },
+ {
+  "n": 324,
+  "key": "now-wdwnt-rober",
+  "title": "WDWNT: Behind the Scenes Look at Development of Spider-Man Stuntronic (March 2025)",
+  "url": "https://wdwnt.com/2025/03/new-video-of-imagineering-shares-development-of-stuntronic-and-possible-model-of-lion-king-land-for-disneyland-paris/"
+ },
+ {
+  "n": 325,
+  "key": "now-kenny",
+  "title": "KennythePirate: Disney Stuntronic malfunctions mid performance",
+  "url": "https://www.kennythepirate.com/2022/06/09/check-out-this-disney-stuntronic-as-it-malfunctions-mid-performance/"
+ },
+ {
+  "n": 326,
+  "key": "now-univ2",
+  "title": "Recruiter.com: Animatronics Systems Technician, NBCUniversal",
+  "url": "https://jobs.recruiter.com/jobs/7234484696-animatronics-systems-technician"
+ },
+ {
+  "n": 327,
+  "key": "now-legoland",
+  "title": "Merlin Entertainments: Model Animation and Electromechanical Technician job posting",
+  "url": "https://careers-na-merlinentertainments.icims.com/jobs/13565/model-animation-technician/job"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "date": "1977-05",
+  "label": "First Pizza Time Theatre",
+  "detail": "Nolan Bushnell opens in San Jose with robots in picture frames. Sources give May 9, 16 and 17.",
+  "source_url": "https://www.chuckecheese.com/whitby-on/our-history",
+  "era": "Pizza"
+ },
+ {
+  "date": "1979-06",
+  "label": "Brock signs up",
+  "detail": "Hotel operator Robert Brock agrees to open Pizza Time Theatres in 16 states.",
+  "source_url": "https://www.fastcompany.com/40425172/robots-pizza-and-magic-the-chuck-e-cheese-origin-story?partner=rss",
+  "era": "Pizza"
+ },
+ {
+  "date": "1980-03",
+  "label": "ShowBiz Pizza Place opens",
+  "detail": "The Rock-afire Explosion makes its restaurant debut in Kansas City, Missouri.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html",
+  "era": "Pizza"
+ },
+ {
+  "date": "1984-03",
+  "label": "Pizza Time goes bankrupt",
+  "detail": "ShowBiz takes the company over and completes the merger in 1985.",
+  "source_url": "https://www.fastcompany.com/40425172/robots-pizza-and-magic-the-chuck-e-cheese-origin-story?partner=rss",
+  "era": "Pizza"
+ },
+ {
+  "date": "1990",
+  "label": "Concept Unification",
+  "detail": "Rock-afire robots start becoming Munch's Make Believe Band.",
+  "source_url": "https://spectrum.ieee.org/chuck-e-cheese-animatronics",
+  "era": "Pizza"
+ },
+ {
+  "date": "2023-11-02",
+  "label": "The band is retired",
+  "detail": "Chuck E. Cheese says only Northridge, California, will keep its robots.",
+  "source_url": "https://ca.finance.yahoo.com/news/show-over-munchs-believe-band-032425731.html",
+  "era": "Now"
+ },
+ {
+  "date": "2024-05-30",
+  "label": "Five bands reprieved",
+  "detail": "Springfield, Hicksville and Charlotte join Northridge and Nanuet.",
+  "source_url": "https://www.kctv5.com/2024/05/30/some-chuck-e-cheese-locations-will-keep-their-animatronic-bands/",
+  "era": "Now"
+ },
+ {
+  "date": "2026-08-07",
+  "label": "Toronto plaza application",
+  "detail": "A city notice covers an application for five buildings of up to 49 stories at the plaza with Canada's last band.",
+  "source_url": "https://secure.toronto.ca/nm/api/individual/notice/7787.do",
+  "era": "Now"
+ },
+ {
+  "date": "2026-06-06",
+  "label": "A new Rock-afire show",
+  "detail": "The Volo Museum in Illinois premieres what it calls the first in more than 30 years.",
+  "source_url": "https://volofun.com/?p=8184",
+  "era": "Now"
+ }
+]

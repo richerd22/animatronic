@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Rock-afire Explosion shows built",
+  "year": "1983",
+  "kind": "Count",
+  "figure": "280",
+  "detail": "Nashville Scene, for 1980 to 1983.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Creative Engineering staff at its peak",
+  "year": "1983 circa",
+  "kind": "Count",
+  "figure": "325 people",
+  "detail": "Nashville Scene.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Used Rock-afire set",
+  "year": "2005",
+  "kind": "Price",
+  "figure": "$12,800",
+  "detail": "Paid by collector Travis Schafer to Aaron Fechter, says the Nashville Scene.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Mini-stage Rock-afire set",
+  "year": "2002",
+  "kind": "Price",
+  "figure": "$65,000",
+  "detail": "Paid by the owner of a Nashville bowling alley, says the Nashville Scene.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Repairing one Rock-afire set",
+  "year": "2013",
+  "kind": "Price",
+  "figure": "$20,000 to $30,000",
+  "detail": "Aaron Fechter's estimate, made without seeing the set.",
+  "source_url": "https://www.nashvillescene.com/news/a-hot-1980s-band-has-its-final-residency-in-a-west-nashville-bowling-alley-if/article_df9e025a-417c-5550-a37b-c7642cbe6641.html"
+ },
+ {
+  "name": "Movements at once in an early Pizza Time show",
+  "year": "1977 circa",
+  "kind": "Count",
+  "figure": "more than 200",
+  "detail": "IEEE Spectrum, for the busiest moments. Programming took about three hours per minute of show.",
+  "source_url": "https://spectrum.ieee.org/chuck-e-cheese-animatronics"
+ },
+ {
+  "name": "American Chuck E. Cheese restaurants with a band",
+  "year": "2024",
+  "kind": "Count",
+  "figure": "about 30",
+  "detail": "A company spokesperson in May 2024, down from about 60 the previous November.",
+  "source_url": "https://pressherald.com/?p=7315942"
+ }
+]

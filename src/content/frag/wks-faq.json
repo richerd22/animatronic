@@ -1,0 +1,52 @@
+[
+ {
+  "q": "Are animatronics robots?",
+  "a": "They have motors and joints like robots, but the movements and sound are recorded beforehand and the figure does not react to its surroundings.",
+  "section": "works"
+ },
+ {
+  "q": "Do animatronics use hydraulics or pneumatics?",
+  "a": "Both. Hydraulics tend to be used in large figures. Air is used where an oil leak would be a problem, as with the birds over the audience in Disney's Tiki Room.",
+  "section": "works"
+ },
+ {
+  "q": "How long does it take to program an animatronic?",
+  "a": "One account of Disney's method puts it at about eight hours for one second of movement.",
+  "section": "works"
+ },
+ {
+  "q": "How were animatronics controlled before computers?",
+  "a": "With cams and levers, then with tones on magnetic tape that tripped relays and opened air valves.",
+  "section": "works"
+ },
+ {
+  "q": "How many movements did the 1964 Lincoln have?",
+  "a": "By one count 57, with 22 of them in the head.",
+  "section": "works"
+ },
+ {
+  "q": "What is animatronic skin made of?",
+  "a": "Usually silicone rubber for human figures. Foam latex is the other common choice.",
+  "section": "skin"
+ },
+ {
+  "q": "Who invented the uncanny valley?",
+  "a": "Masahiro Mori, a Japanese robotics professor, in an essay published in 1970.",
+  "section": "skin"
+ },
+ {
+  "q": "Is the uncanny valley proven?",
+  "a": "No. Many researchers say Mori's graph isn't literally correct, and they disagree on how to define the effect.",
+  "section": "skin"
+ },
+ {
+  "q": "Do animatronics have real human hair?",
+  "a": "Some do. Disney has used wigs of natural human hair, and the Lincoln museum's figures have it at most visible edges.",
+  "section": "skin"
+ },
+ {
+  "q": "How many motors are in Sophia the robot's face?",
+  "a": "32 by one research paper's count: 5 in the brow, 11 for the eyes, 2 in the nose and 14 around the mouth.",
+  "section": "skin"
+ }
+]

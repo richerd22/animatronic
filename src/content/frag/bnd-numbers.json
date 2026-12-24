@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Fingers' fingers",
+  "year": "2013",
+  "kind": "Count",
+  "figure": "78 fingers",
+  "detail": "NPR. The Rijeka 2020 program says 76.",
+  "source_url": "https://www.npr.org/sections/alltechconsidered/2013/09/14/216482747/musical-robots-take-the-stage-for-harmony-not-domination"
+ },
+ {
+  "name": "Mach's top speed",
+  "year": "2014",
+  "kind": "Speed",
+  "figure": "over 1,000 beats a minute",
+  "detail": "element14, on the Z-Machines guitarist.",
+  "source_url": "https://community.element14.com/technologies/robotics/b/blog/posts/squarepusher-and-the-z-machines---music-for-robots"
+ },
+ {
+  "name": "Compressorhead's height",
+  "year": "2015",
+  "kind": "Size",
+  "figure": "5 feet",
+  "detail": "The Robot Report.",
+  "source_url": "https://www.therobotreport.com/compressorhead-robot-band-launches-kickstarter-for-album-vocalist/"
+ },
+ {
+  "name": "A robot singer and an album",
+  "year": "2015",
+  "kind": "Price",
+  "figure": "$318,445",
+  "detail": "The Kickstarter target, reported by The Robot Report.",
+  "source_url": "https://www.therobotreport.com/compressorhead-robot-band-launches-kickstarter-for-album-vocalist/"
+ },
+ {
+  "name": "Hairs in the Violina's bow",
+  "year": "1908 circa",
+  "kind": "Count",
+  "figure": "1,344 horsehairs",
+  "detail": "Its New York distributor, quoted by collector Rick Crandall.",
+  "source_url": "https://rickcrandall.net/ultimate-music-collectible-automatic-violin-piano/"
+ },
+ {
+  "name": "Response time of the Caulkins guitar",
+  "year": "2010",
+  "kind": "Speed",
+  "figure": "under 5 milliseconds",
+  "detail": "Pat Metheny to Sound On Sound.",
+  "source_url": "https://www.soundonsound.com/people/pat-methenys-orchestrion"
+ },
+ {
+  "name": "Five Nights at Freddy's opening weekend",
+  "year": "2023",
+  "kind": "Price",
+  "figure": "$130 million",
+  "detail": "Worldwide, reported by Bloody Disgusting.",
+  "source_url": "https://bloody-disgusting.com/movie/3786283/heres-the-full-list-of-box-office-records-the-five-nights-at-freddys-movie-just-shattered/"
+ }
+]

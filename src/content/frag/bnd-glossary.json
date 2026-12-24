@@ -1,0 +1,38 @@
+[
+ {
+  "term": "Orchestrion",
+  "definition": "A machine that imitates an orchestra, playing from pinned rollers or a perforated paper roll.",
+  "section": "bands",
+  "source_url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/orchestrions.html"
+ },
+ {
+  "term": "Solenoid",
+  "definition": "An electromagnet that makes a quick mechanical movement, such as striking with a drumstick.",
+  "section": "bands",
+  "source_url": "https://www.tpr.org/2010-04-16/man-and-machines-pat-methenys-orchestrion"
+ },
+ {
+  "term": "MIDI sequencer",
+  "definition": "The device or program that sends a stored list of notes to instruments, robots included.",
+  "section": "bands",
+  "source_url": "https://en.wikipedia.org/wiki/Compressorhead"
+ },
+ {
+  "term": "Disklavier",
+  "definition": "Yamaha's modern player piano, which uses solenoids instead of air.",
+  "section": "bands",
+  "source_url": "https://www.soundonsound.com/people/pat-methenys-orchestrion"
+ },
+ {
+  "term": "Masklophobia",
+  "definition": "An informal name for the fear of masks, mascots and people in costume.",
+  "section": "fear",
+  "source_url": "https://en.wikipedia.org/wiki/Masklophobia"
+ },
+ {
+  "term": "Coulrophobia",
+  "definition": "The fear of clowns.",
+  "section": "fear",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9931735/"
+ }
+]
