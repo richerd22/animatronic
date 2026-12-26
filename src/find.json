@@ -1,0 +1,92 @@
+{
+ "name": "The Animatronic",
+ "titles": {
+  "automata": "Automata: the machines before animatronics",
+  "bands": "Robot bands and orchestrions",
+  "breaks": "Why animatronics break: the yeti, the dragon, Olaf",
+  "curtain": "Which Chuck E. Cheese locations still have the band",
+  "disney": "Who invented the animatronic: Disney, the Tiki Room, Lincoln",
+  "fear": "Why people are scared of animatronics",
+  "movies": "Movie animatronics: Jaws, E.T., Jurassic Park",
+  "now": "Who builds animatronics today, and what they cost",
+  "pizza": "Chuck E. Cheese, ShowBiz and the Rock-afire Explosion",
+  "skin": "The uncanny valley and animatronic faces",
+  "stage": "Giant animatronics: dinosaurs, King Kong, the elephant",
+  "works": "How an animatronic moves: air, hydraulics, programming"
+ },
+ "noticed": [
+  [
+   "The band at the pizza place is gone",
+   "/curtain/#why-did-chuck-e-cheese-get-rid-of-the-robots"
+  ],
+  [
+   "It blinked at me",
+   "/skin/#why-do-animatronics-look-creepy"
+  ],
+  [
+   "The yeti doesn't move",
+   "/breaks/#what-happened-to-the-yeti-on-expedition-everest"
+  ],
+  [
+   "Why is he a rat?",
+   "/pizza/#why-is-chuck-e-cheese-a-rat"
+  ],
+  [
+   "The shark never worked",
+   "/movies/#why-did-the-jaws-shark-keep-breaking"
+  ],
+  [
+   "How big was the real T. rex?",
+   "/movies/#how-big-was-the-jurassic-park-t-rex"
+  ],
+  [
+   "The president stood up",
+   "/disney/#how-did-disney-make-abraham-lincoln-move"
+  ],
+  [
+   "My kid won't go near the mouse",
+   "/fear/#is-it-normal-for-a-child-to-be-scared-of-costumed-characters"
+  ],
+  [
+   "A duck that ate and pooped",
+   "/automata/#was-vaucanson-s-digesting-duck-real"
+  ],
+  [
+   "A metal band made of metal",
+   "/bands/#who-are-the-robots-in-compressorhead"
+  ],
+  [
+   "The dragon caught fire",
+   "/breaks/#why-did-the-disneyland-dragon-catch-fire"
+  ],
+  [
+   "I want one",
+   "/now/#can-you-buy-a-cheap-animatronic"
+  ]
+ ],
+ "headings": {
+  "curtain": {
+   "who-saved-the-old-robot-bands": "Who saved the old pizza robot bands?"
+  },
+  "disney": {
+   "what-came-after-lincoln": "What came after Disney's Lincoln animatronic?"
+  },
+  "now": {
+   "how-long-does-it-take-to-build-one": "How long does it take to build an animatronic?"
+  },
+  "stage": {
+   "how-heavy-are-the-arena-dinosaurs": "How heavy are the Walking with Dinosaurs dinosaurs?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "works": [
+   {
+    "at": "how-does-the-music-stay-in-sync-with-the-robots",
+    "name": "The Click",
+    "url": "https://click.cold.fyi/show/#what-runs-fountains-theme-parks-museums-and-opening-ceremonies",
+    "text": "What runs fountains, theme parks, museums and opening ceremonies?"
+   }
+  ]
+ }
+}
